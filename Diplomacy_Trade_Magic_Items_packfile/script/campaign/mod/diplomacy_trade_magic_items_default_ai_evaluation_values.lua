@@ -15,6 +15,11 @@ return {
     -- without one, like at war)
     trade_agreement_only = false,
 
+    -- 1.1.1: unique (purple) items in the lists. Items only named
+    -- characters can wear and items run by campaign scripts (never traded
+    -- list, e.g. the Runefangs) stay out; unique_fusable never trades
+    trade_unique_items = false,
+
     -- gold in the deal: this much gold is one point
     payment_per_point = 1000,
 
@@ -25,7 +30,9 @@ return {
         common = 2.5,
         uncommon = 6,
         rare = 14.4,
-        crafted = 20
+        crafted = 20,
+        -- 1.1.1, only with trade_unique_items
+        unique = 35
     },
 
     -- the same for ancillaries, the Banners and Followers tabs; none is
@@ -33,7 +40,9 @@ return {
     ancillary_points = {
         common = 2,
         uncommon = 4,
-        rare = 8
+        rare = 8,
+        -- 1.1.1, only with trade_unique_items
+        unique = 16
     },
 
     -- a demanded item worn by one of their characters costs this percent

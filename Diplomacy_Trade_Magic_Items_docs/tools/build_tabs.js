@@ -101,14 +101,33 @@ function not(field, values) {
     return values.map(value => R + field + ' != "' + value + '"').join(' && ');
 }
 
-// shared by all tabs: transferable, not unique / crafted rune / scrap
+// unique items run by vanilla campaign scripts (Runefangs, rare items,
+// caravans...): never listed, never mirrored (1.1.1, findings 7.8)
+const NEVER_TRADED = require('./never_traded_items.json').keys.map(entry => entry.key);
+// 1.1.1: race-locked rare items, listed only when both sides can use them
+const SAME_RACE_ONLY = require('./never_traded_items.json').same_race_only.map(entry => entry.key);
+
+// 1.1.1: unique items only with the MCT setting trade_unique_items (the
+// script sets this object before the lists bind) and only when a generic
+// character can wear them: no subtype limit, or a limit that includes a
+// subtype the game can auto-generate (named characters have
+// AutoGenerate false)
+const UNIQUE_ALLOWED = '(' + R + 'UniquenessRecordContext.Key != "wh_main_anc_group_unique"'
+    + ' || (ScriptObjectContext("trade_magic_items_allow_unique").StringValue == "1"'
+    + ' && (' + R + 'IncludedAgentSubtypesList.Size == 0'
+    + ' || ' + R + 'IncludedAgentSubtypesList.Any(AutoGenerate == true))))';
+
+// shared by all tabs: transferable, not unique_fusable / scrap, unique as
+// above, not on the never traded list. 1.1.1: the rarity group
+// wh2_dlc17_anc_group_rune (uniqueness score 151) is no longer excluded:
+// no vanilla item has it (dwarf runes are common / uncommon / rare /
+// unique, their subcategories decide, see below).
+// KEEP IN SYNC with AD_FILTER_BASE in the screen script.
 const BASE = R + 'Transferrable == true && ' + not('UniquenessRecordContext.Key', [
-    'wh_main_anc_group_unique',
     'wh_main_anc_group_unique_fusable',
-    'wh2_dlc17_anc_group_rune',
     'wh_main_anc_group_scrap',
     'wh_main_anc_group_scrap_upgraded'
-]);
+]) + ' && ' + UNIQUE_ALLOWED + ' && ' + not('Key', NEVER_TRADED);
 
 // both sides can use the original (race lock, faction set)
 const SAME_RACE = R + 'CanFactionUseAncillary(PlayersFaction.FactionRecordContext) && '
@@ -120,7 +139,8 @@ const FILTERS = {
     magic_items_list: R + 'CategoryContext.IsHidden == false'
         + ' && ' + not('CategoryContext.Category', ['general', 'mount'])
         + ' && ' + BASE
-        + ' && ((' + R + 'SubcategoryContext.Subcategory != "character_rune" && ' + R + 'IncludedAgentSubtypesList.Size == 0)'
+        + ' && ((' + R + 'SubcategoryContext.Subcategory != "character_rune" && ' + R + 'IncludedAgentSubtypesList.Size == 0'
+        + ' && ' + not('Key', SAME_RACE_ONLY) + ')'
         + ' || (' + SAME_RACE + '))',
 
     // banners, banner runes, engineering runes; the 11 basic banners have
@@ -250,6 +270,85 @@ function indentLines(text, tabs) {
     return text.split('\n').map(line => tabs + line).join('\n');
 }
 
+// 1.1.1: the no-mirror warning, hidden, over the item icon of the Magic
+// Items rows only (the other tabs list same-race items, which always
+// arrive). Copied from vanilla's dy_alert_icon (character_details_panel_
+// details: an extra child in the equipment_items_frame of an
+// ancillary_entry instance, user property dynamic_child), without its
+// visibility callback: the screen script shows it and sets its tooltip.
+const NO_MIRROR_ID = 'trade_magic_items_no_mirror';
+// big, centred on the item icon, inside its visible frame (about 45 px
+// inside the 77x79 frame image; user, 2026-12-12). popup_alert.png is the
+// same orange triangle at 51x44, sharper than the 24 px icon scaled up.
+const NO_MIRROR_IMAGE = 'ui/skins/default/popup_alert.png';
+const NO_MIRROR_WIDTH = 40;
+const NO_MIRROR_HEIGHT = 34;
+// a little up from the centre: the triangle looked low (user, 2026-12-12)
+const NO_MIRROR_OFFSET = '0.00,-3.00';
+
+function addNoMirrorIcon(inside, blocks) {
+    const iconLine = /^(\t*)<dy_icon this="[0-9A-F-]+"\/>$/m;
+    const found = inside.match(iconLine);
+
+    if (!found || inside.match(new RegExp(iconLine.source, 'gm')).length !== 1) {
+        fail('dy_icon of the magic items row not found once');
+    }
+
+    const guid = newGuid();
+    const imageGuid = newGuid();
+    const stateGuid = newGuid();
+    const metricGuid = newGuid();
+
+    const block = [
+        '\t\t<' + NO_MIRROR_ID,
+        '\t\t\tthis="' + guid + '"',
+        '\t\t\tid="' + NO_MIRROR_ID + '"',
+        '\t\t\tdocking="Center"',
+        '\t\t\tdock_offset="' + NO_MIRROR_OFFSET + '"',
+        '\t\t\tvisible="false"',
+        '\t\t\tpriority="60"',
+        '\t\t\ttooltipslocalised="true"',
+        '\t\t\tuniqueguid="' + guid + '"',
+        '\t\t\tcurrentstate="' + stateGuid + '"',
+        '\t\t\tdefaultstate="' + stateGuid + '">',
+        '\t\t\t<userproperties>',
+        '\t\t\t\t<property',
+        '\t\t\t\t\tname="dynamic_child"',
+        '\t\t\t\t\tvalue="1"/>',
+        '\t\t\t</userproperties>',
+        '\t\t\t<componentimages>',
+        '\t\t\t\t<component_image',
+        '\t\t\t\t\tthis="' + imageGuid + '"',
+        '\t\t\t\t\tuniqueguid="' + imageGuid + '"',
+        '\t\t\t\t\timagepath="' + NO_MIRROR_IMAGE + '"/>',
+        '\t\t\t</componentimages>',
+        '\t\t\t<states>',
+        '\t\t\t\t<default',
+        '\t\t\t\t\tthis="' + stateGuid + '"',
+        '\t\t\t\t\tname="default"',
+        '\t\t\t\t\twidth="' + NO_MIRROR_WIDTH + '"',
+        '\t\t\t\t\theight="' + NO_MIRROR_HEIGHT + '"',
+        '\t\t\t\t\tinteractive="true"',
+        '\t\t\t\t\tuniqueguid="' + stateGuid + '">',
+        '\t\t\t\t\t<imagemetrics>',
+        '\t\t\t\t\t\t<image',
+        '\t\t\t\t\t\t\tthis="' + metricGuid + '"',
+        '\t\t\t\t\t\t\tuniqueguid="' + metricGuid + '"',
+        '\t\t\t\t\t\t\tcomponentimage="' + imageGuid + '"',
+        '\t\t\t\t\t\t\twidth="' + NO_MIRROR_WIDTH + '"',
+        '\t\t\t\t\t\t\theight="' + NO_MIRROR_HEIGHT + '"/>',
+        '\t\t\t\t\t</imagemetrics>',
+        '\t\t\t\t</default>',
+        '\t\t\t</states>',
+        '\t\t</' + NO_MIRROR_ID + '>'
+    ].join('\n');
+
+    return {
+        inside: inside.replace(iconLine, found[0] + '\n' + found[1] + '<' + NO_MIRROR_ID + ' this="' + guid + '"/>'),
+        blocks: blocks + '\n' + block
+    };
+}
+
 // --- main ---
 
 if (!fs.existsSync(SOURCE)) {
@@ -310,6 +409,13 @@ VIEWS.forEach((entry, index) => {
         blocks = replaceOnce(blocks, '\t\t<magic_items_list\n', '\t\t<' + entry.list + '\n', entry.list + ' tag');
         blocks = replaceOnce(blocks, 'id="magic_items_list"', 'id="' + entry.list + '"', entry.list + ' id');
         blocks = replaceOnce(blocks, '\t\t</magic_items_list>', '\t\t</' + entry.list + '>', entry.list + ' end tag');
+    }
+
+    if (entry.list === 'magic_items_list') {
+        const marked = addNoMirrorIcon(inside, blocks);
+
+        inside = marked.inside;
+        blocks = marked.blocks;
     }
 
     blocks = blocks.replace(filterPattern, filterAttribute(entry.list));

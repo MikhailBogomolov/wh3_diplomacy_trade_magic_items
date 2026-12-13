@@ -9,7 +9,7 @@
 trade_magic_items = trade_magic_items or {}
 
 
-local AD_VERSION = "1.1.0"
+local AD_VERSION = "1.1.2"
 
 
 ------------------------------------------------------------
@@ -36,7 +36,9 @@ local AD_RARITY_NAMES = {
     wh_main_anc_group_common = "common",
     wh_main_anc_group_uncommon = "uncommon",
     wh_main_anc_group_rare = "rare",
-    wh_main_anc_group_crafted = "crafted"
+    wh_main_anc_group_crafted = "crafted",
+    -- 1.1.1: listed only with the trade_unique_items setting
+    wh_main_anc_group_unique = "unique"
 }
 
 -- gold in the deal: settings.payment_per_point gold is one point, + when we
@@ -404,9 +406,10 @@ end
 -- remaining holder is re-equipped and the pooled copies that stay are
 -- added back - holders of duplicates keep their item.
 -- Giving: the original when the receiver may own it (faction set),
--- otherwise its mirror <key>_diplomacy_tradeable (generated, see
--- diplomacy_tradeable_magic_items_mirror.lua); a mirror going back to
--- its own race turns into the original again.
+-- otherwise its mirror <key>_diplomacy_tradeable when the database has
+-- it (ours from tools/build_diplomacy_tradeable_mirrors.js, or another
+-- mod's); a mirror going back to its own race turns into the original
+-- again.
 ------------------------------------------------------------
 
 trade_magic_items.TRADE_EVENT = "trade_magic_items_trade"
@@ -428,18 +431,74 @@ local function ad_original_key(key)
 end
 
 
+------------------------------------------------------------
+-- MIRRORS BY KEY (1.1.2)
+-- An item has a mirror when the database has the record
+-- <key>_diplomacy_tradeable: ours and other mods' alike, so a modder
+-- only adds db rows, no script (until 1.1.1 a generated Lua map
+-- original -> faction set, vanilla items only). Read through CCO: the
+-- database is the same on every client, so in MP every client gets
+-- the same answer.
+------------------------------------------------------------
+
+-- original key -> true / false, for the session (the database does not
+-- change during a game)
+local ad_mirror_record_cache = {}
+
+
+-- a record by key: DatabaseRecordContext(type, key) in an expression on
+-- the faction (PROVEN 1.1.2: an existing key reads, a missing one gives
+-- nothing)
+local function ad_record_call(faction, key, expression)
+    return trade_magic_items.get_context(
+        "CcoCampaignFaction",
+        tostring(faction:command_queue_index()),
+        "DatabaseRecordContext(\"CcoAncillaryRecord\", \"" .. key .. "\")." .. expression
+    )
+end
+
+
+-- true when the database has the mirror record of this original key
+function trade_magic_items.has_mirror_record(original, faction)
+    local cached = ad_mirror_record_cache[original]
+
+    if cached ~= nil then
+        return cached
+    end
+
+    local mirror = original .. AD_MIRROR_SUFFIX
+    local found = ad_record_call(faction, mirror, "Key") == mirror
+
+    ad_mirror_record_cache[original] = found
+
+    return found
+end
+
+
+-- whether the receiver may own the original (its faction set); a failed
+-- read counts as "may own": the original goes, as before 1.1.2
+local function ad_receiver_can_use(original, receiver)
+    local can_use = ad_record_call(receiver, original,
+        "CanFactionUseAncillary(FactionContextFromKey(\"" .. receiver:name() .. "\").FactionRecordContext)")
+
+    if type(can_use) ~= "boolean" then
+        trade_magic_items.log("WARNING: could not read whether " .. receiver:name() .. " can own " .. original .. " (" .. tostring(can_use) .. "), giving the original")
+        return true
+    end
+
+    return can_use
+end
+
+
 -- what the receiver gets for this item
 function trade_magic_items.delivery_key(key, receiver)
     local original = ad_original_key(key)
 
-    if not diplomacy_tradeable_magic_items_mirror then
-        trade_magic_items.log("WARNING: mirror table not loaded, giving " .. original)
+    if not trade_magic_items.has_mirror_record(original, receiver) then
         return original
     end
 
-    local faction_set = diplomacy_tradeable_magic_items_mirror[original]
-
-    if not faction_set or receiver:is_contained_in_faction_set(faction_set) then
+    if ad_receiver_can_use(original, receiver) then
         return original
     end
 

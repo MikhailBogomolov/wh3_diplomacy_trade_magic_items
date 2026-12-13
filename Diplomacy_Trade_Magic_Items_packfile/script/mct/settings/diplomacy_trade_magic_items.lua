@@ -23,7 +23,7 @@ local mod = mct:register_mod(spec.MOD_KEY)
 -- mct_diplomacy_trade_magic_items_title / _author / _description.
 -- Keep the version in step with AD_VERSION in the deal manager (this file
 -- runs before the campaign scripts, so it cannot read it)
-mod:set_version(1.1, "1.1.0")
+mod:set_version(1.1, "1.1.2")
 mod:set_workshop_id("3832894578")
 -- the Workshop thumbnail, 256x256: shown at its own size, not stretched
 mod:set_main_image("ui/mct/diplomacy_trade_magic_items.png", 256, 256)

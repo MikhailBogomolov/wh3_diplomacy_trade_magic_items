@@ -44,3 +44,4 @@ trade_magic_items_your_banners	Ваши Знамёна	false
 trade_magic_items_their_banners	Их Знамёна	false
 trade_magic_items_your_followers	Ваши Спутники	false
 trade_magic_items_their_followers	Их Спутники	false
+trade_magic_items_no_mirror_tooltip	У этого предмета нет зеркальной версии для обмена.||Скорее всего, предмет не дойдёт до фракции другой расы. Для полной работоспособности нужно обновить моды.	false

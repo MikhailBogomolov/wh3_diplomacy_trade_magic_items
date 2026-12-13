@@ -12,12 +12,15 @@ mct_diplomacy_trade_magic_items_section_attitude_destruction	Attitude: Destructi
 mct_diplomacy_trade_magic_items_section_memory	Deal memory	false
 mct_diplomacy_trade_magic_items_trade_agreement_only_text	Trade only with a trade agreement	false
 mct_diplomacy_trade_magic_items_trade_agreement_only_tooltip	Magic items, banners and followers can only be traded with factions you have a trade agreement with. Off by default.	false
+mct_diplomacy_trade_magic_items_trade_unique_items_text	Trade unique items	false
+mct_diplomacy_trade_magic_items_trade_unique_items_tooltip	Unique (purple) items can be traded too. Unique magic items reach any race, like the other magic items; unique banners and followers, like all banners and followers, stay within one race. Items that only named characters can wear, and items run by campaign scripts (such as the Runefangs), stay out. Off by default.	false
 mct_diplomacy_trade_magic_items_payment_per_point_text	Payment per point	false
 mct_diplomacy_trade_magic_items_payment_per_point_tooltip	How much gold one point of the deal evaluation is worth. Changes every price in gold. Default: 1000.	false
 mct_diplomacy_trade_magic_items_rarity_common	Common	false
 mct_diplomacy_trade_magic_items_rarity_uncommon	Uncommon	false
 mct_diplomacy_trade_magic_items_rarity_rare	Rare	false
 mct_diplomacy_trade_magic_items_rarity_crafted	Crafted	false
+mct_diplomacy_trade_magic_items_rarity_unique	Unique	false
 mct_diplomacy_trade_magic_items_attitude_25	Attitude 25 or better	false
 mct_diplomacy_trade_magic_items_attitude_50	Attitude 50 or better	false
 mct_diplomacy_trade_magic_items_attitude_100	Attitude 100 or better	false

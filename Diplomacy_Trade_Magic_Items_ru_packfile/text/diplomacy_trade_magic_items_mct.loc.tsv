@@ -12,12 +12,15 @@ mct_diplomacy_trade_magic_items_section_attitude_destruction	Отношения:
 mct_diplomacy_trade_magic_items_section_memory	Память сделок	false
 mct_diplomacy_trade_magic_items_trade_agreement_only_text	Торговать только при торговом соглашении	false
 mct_diplomacy_trade_magic_items_trade_agreement_only_tooltip	Магическими предметами, знамёнами и спутниками можно торговать только с фракциями, с которыми у вас заключено торговое соглашение. По умолчанию выключено.	false
+mct_diplomacy_trade_magic_items_trade_unique_items_text	Торговля уникальными предметами	false
+mct_diplomacy_trade_magic_items_trade_unique_items_tooltip	Уникальными (фиолетовыми) предметами тоже можно торговать. Уникальные магические предметы, как и остальные магические предметы, передаются любой расе. Уникальные знамёна и спутники, как и все знамёна и спутники, — только в пределах одной расы. Предметы, которые могут носить только именные персонажи, и предметы, которыми управляют скрипты кампании (например, рунные клыки), в торговлю не попадают. По умолчанию опция выключена.	false
 mct_diplomacy_trade_magic_items_payment_per_point_text	Ценность пункта в валюте	false
 mct_diplomacy_trade_magic_items_payment_per_point_tooltip	Сколько золота стоит один пункт оценки сделки. Меняет все цены в золоте. По умолчанию: 1000.	false
 mct_diplomacy_trade_magic_items_rarity_common	Обычный	false
 mct_diplomacy_trade_magic_items_rarity_uncommon	Необычный	false
 mct_diplomacy_trade_magic_items_rarity_rare	Редкий	false
 mct_diplomacy_trade_magic_items_rarity_crafted	Созданный	false
+mct_diplomacy_trade_magic_items_rarity_unique	Уникальный	false
 mct_diplomacy_trade_magic_items_attitude_25	Отношения 25 и выше	false
 mct_diplomacy_trade_magic_items_attitude_50	Отношения 50 и выше	false
 mct_diplomacy_trade_magic_items_attitude_100	Отношения 100 и выше	false

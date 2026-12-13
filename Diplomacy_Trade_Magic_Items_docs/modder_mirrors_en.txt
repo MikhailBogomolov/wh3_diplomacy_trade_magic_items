@@ -1,0 +1,11 @@
+How to make your race-locked items tradeable across races (Trade Magic Items 1.1.2+)
+
+Items with a faction_set other than "all" can't be given to a faction of another race. For those, Trade Magic Items trades a "mirror": a copy of the item that any faction can own. The mod finds a mirror by its key, so you only add database rows, no script. If an item has no mirror, the trade window marks it with an orange warning triangle, and it will most likely not reach the other race.
+
+To make a mirror, copy every row of the original item: in the ancillary tables and in the loc. Each row has a column with the item's key; take the rows with the original key, copy them and change the key to <original_key>_diplomacy_tradeable. Leave the other columns as they are, except two in ancillaries_tables:
+- faction_set = all
+- randomly_dropped = false (so it never drops on its own)
+
+If the item is part of an item set, copy the set the same way, as <set_key>_diplomacy_tradeable, made of the mirrors.
+
+A buyer that can own the original gets the original; anyone else gets the mirror. When a mirror goes back to the original's race, it turns into the original again. Without Trade Magic Items installed, the mirrors do nothing.

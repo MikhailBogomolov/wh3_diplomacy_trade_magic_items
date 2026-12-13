@@ -114,6 +114,9 @@ local AD_ITEM_LIST_IDS = {
 -- read by the list filters (ScriptObjectContext)
 local AD_PARTNER_CONTEXT = "trade_magic_items_partner"
 
+-- 1.1.1: "1" when the setting trade_unique_items is on, else "0"
+local AD_ALLOW_UNIQUE_CONTEXT = "trade_magic_items_allow_unique"
+
 
 -- the partner of a deal that came from another player, while its window
 -- is open: on that client the negotiation context may be someone else
@@ -184,21 +187,108 @@ local function ad_bind_item_list(panel, column_id, faction)
 end
 
 
+-- unique items run by vanilla campaign scripts (findings 7.8): never listed.
+-- KEEP IN SYNC with tools/never_traded_items.json (build_tabs.js and the
+-- mirror generator read it)
+local AD_NEVER_TRADED = {
+    "wh2_dlc10_dwf_anc_armour_starmetal_plate_caravan",
+    "wh2_dlc10_dwf_anc_talisman_the_ankor_chain_caravan",
+    "wh2_dlc13_anc_talisman_stadsraad_key",
+    "wh2_dlc13_anc_talisman_sylvania_journal",
+    "wh2_dlc13_anc_weapon_runefang_averland",
+    "wh2_dlc13_anc_weapon_runefang_hochland",
+    "wh2_dlc13_anc_weapon_runefang_middenland",
+    "wh2_dlc13_anc_weapon_runefang_nordland",
+    "wh2_dlc13_anc_weapon_runefang_ostermark",
+    "wh2_dlc13_anc_weapon_runefang_ostland",
+    "wh2_dlc13_anc_weapon_runefang_reikland",
+    "wh2_dlc13_anc_weapon_runefang_solland",
+    "wh2_dlc13_anc_weapon_runefang_stirland",
+    "wh2_dlc13_anc_weapon_runefang_talabecland",
+    "wh2_dlc13_anc_weapon_runefang_wissenland",
+    "wh3_dlc23_anc_convoy_bones_of_the_maw",
+    "wh3_dlc23_anc_convoy_crown_of_skulls",
+    "wh3_dlc23_anc_convoy_eternal_servant",
+    "wh3_dlc23_anc_convoy_everchanging_shield",
+    "wh3_dlc23_anc_convoy_everlasting_glacier",
+    "wh3_dlc23_anc_convoy_mirror_blade",
+    "wh3_dlc23_anc_convoy_obedient_mutant",
+    "wh3_dlc23_anc_convoy_orc_shaman",
+    "wh3_dlc23_anc_convoy_radiating_spike",
+    "wh3_dlc23_anc_convoy_ring_of_thorns",
+    "wh3_dlc23_anc_convoy_spiked_whip",
+    "wh3_dlc25_anc_weapon_experimental_explosive_caravan",
+    "wh3_dlc29_anc_nag_follower_nameless_mortarch",
+    "wh3_main_anc_armour_pirate_armour",
+    "wh3_main_anc_caravan_bejewelled_dagger",
+    "wh3_main_anc_caravan_frost_wyrm_skull",
+    "wh3_main_anc_caravan_frozen_pendant",
+    "wh3_main_anc_caravan_grant_of_land",
+    "wh3_main_anc_caravan_gryphon_legion_lance",
+    "wh3_main_anc_caravan_luminark_lens",
+    "wh3_main_anc_caravan_mantle_of_damsel_elena",
+    "wh3_main_anc_caravan_sky_titan_relic",
+    "wh3_main_anc_caravan_spy_in_court",
+    "wh3_main_anc_caravan_statue_of_zharr",
+    "wh3_main_anc_caravan_von_carstein_blade",
+    "wh3_main_anc_caravan_warrant_of_trade",
+    "wh3_main_anc_enchanted_item_book_of_khorne",
+    "wh3_main_anc_enchanted_item_book_of_khorne_1",
+    "wh3_main_anc_enchanted_item_book_of_khorne_1_k",
+    "wh3_main_anc_enchanted_item_book_of_khorne_2",
+    "wh3_main_anc_enchanted_item_book_of_khorne_2_k",
+    "wh3_main_anc_enchanted_item_book_of_khorne_3",
+    "wh3_main_anc_enchanted_item_book_of_khorne_3_k",
+    "wh3_main_anc_enchanted_item_book_of_khorne_4",
+    "wh3_main_anc_enchanted_item_book_of_khorne_4_k",
+    "wh3_main_anc_enchanted_item_book_of_khorne_k",
+    "wh3_main_anc_follower_personal_sycophant",
+    "wh3_main_anc_follower_the_dark_princes_paramour",
+    "wh3_main_anc_talisman_pirate_talisman",
+    "wh3_main_anc_weapon_pirate_sword",
+    "wh3_main_anc_weapon_slaaneshs_blade",
+    "wh_main_anc_weapon_the_middenland_runefang"
+}
+
+-- 1.1.1: race-locked rare items (rare_items drops them only while no copy
+-- exists in the world): listed only within the race, never mirrored, no
+-- warning. KEEP IN SYNC with same_race_only in tools/never_traded_items.json
+local AD_SAME_RACE_ONLY = {
+    ["wh2_main_anc_weapon_the_fellblade"] = true,
+    ["wh3_main_anc_enchanted_item_idol_zak_aloooog"] = true
+}
+
+-- " && Key != ..." for every never traded key, in table order
+local function ad_not_never_traded()
+    local parts = {}
+
+    for _, key in ipairs(AD_NEVER_TRADED) do
+        table.insert(parts, " && AncillaryRecordContext.Key != \"" .. key .. "\"")
+    end
+
+    return table.concat(parts)
+end
+
+-- 1.1.1: unique items only with the setting trade_unique_items (script
+-- object below) and only when a generic character can wear them
+local AD_FILTER_BASE = "AncillaryRecordContext.Transferrable == true"
+    .. " && AncillaryRecordContext.UniquenessRecordContext.Key != \"wh_main_anc_group_unique_fusable\""
+    .. " && AncillaryRecordContext.UniquenessRecordContext.Key != \"wh_main_anc_group_scrap\""
+    .. " && AncillaryRecordContext.UniquenessRecordContext.Key != \"wh_main_anc_group_scrap_upgraded\""
+    .. " && (AncillaryRecordContext.UniquenessRecordContext.Key != \"wh_main_anc_group_unique\""
+    .. " || (ScriptObjectContext(\"trade_magic_items_allow_unique\").StringValue == \"1\""
+    .. " && (AncillaryRecordContext.IncludedAgentSubtypesList.Size == 0"
+    .. " || AncillaryRecordContext.IncludedAgentSubtypesList.Any(AutoGenerate == true))))"
+    .. ad_not_never_traded()
+
+local AD_FILTER_SAME_RACE = "AncillaryRecordContext.CanFactionUseAncillary(PlayersFaction.FactionRecordContext)"
+    .. " && AncillaryRecordContext.CanFactionUseAncillary(FactionContextFromKey(ScriptObjectContext(\"" .. AD_PARTNER_CONTEXT .. "\").StringValue).FactionRecordContext)"
+
 -- The Banners / Followers filters again, for the tab buttons: whether a
 -- tab has anything must be known when the window opens, before the lists
 -- fill a few frames later (user, test 1: the Banners tab flashed grey on
 -- open). KEEP IN SYNC with FILTERS in tools/build_tabs.js. Once the rows
 -- are read the tabs go by the rows, so a mismatch shows in the log.
-local AD_FILTER_BASE = "AncillaryRecordContext.Transferrable == true"
-    .. " && AncillaryRecordContext.UniquenessRecordContext.Key != \"wh_main_anc_group_unique\""
-    .. " && AncillaryRecordContext.UniquenessRecordContext.Key != \"wh_main_anc_group_unique_fusable\""
-    .. " && AncillaryRecordContext.UniquenessRecordContext.Key != \"wh2_dlc17_anc_group_rune\""
-    .. " && AncillaryRecordContext.UniquenessRecordContext.Key != \"wh_main_anc_group_scrap\""
-    .. " && AncillaryRecordContext.UniquenessRecordContext.Key != \"wh_main_anc_group_scrap_upgraded\""
-
-local AD_FILTER_SAME_RACE = "AncillaryRecordContext.CanFactionUseAncillary(PlayersFaction.FactionRecordContext)"
-    .. " && AncillaryRecordContext.CanFactionUseAncillary(FactionContextFromKey(ScriptObjectContext(\"" .. AD_PARTNER_CONTEXT .. "\").StringValue).FactionRecordContext)"
-
 local AD_TAB_FILTERS = {
     banners = "AncillaryRecordContext.CategoryContext.Category == \"general\""
         .. " && (AncillaryRecordContext.SubcategoryContext.Subcategory == \"banner\""
@@ -228,7 +318,6 @@ local function ad_count_tab_items(player, target)
 
         for _, faction in ipairs({ player, target }) do
             local size = trade_magic_items.get_context("CcoCampaignFaction", tostring(faction:command_queue_index()), "AncillaryList.Filter(" .. filter .. ").Size")
-
             count = count + (type(size) == "number" and size or 0)
         end
 
@@ -247,6 +336,17 @@ local function ad_bind_item_lists(panel)
     if not player or not target then
         trade_magic_items.log("ERROR: player or negotiation target faction not found")
         return
+    end
+
+    -- 1.1.1: the unique items setting for the filters, read fresh (in MP
+    -- the host's MCT values may reach this client late, see settings)
+    trade_magic_items.refresh_settings("lists bound")
+
+    local allow_unique = trade_magic_items.settings.trade_unique_items and "1" or "0"
+    local unique_ok, unique_err = pcall(common.set_context_value, AD_ALLOW_UNIQUE_CONTEXT, allow_unique)
+
+    if not unique_ok then
+        trade_magic_items.log("ERROR: setting the unique items flag for the filters failed: " .. tostring(unique_err))
     end
 
     -- before binding: the filters read it when the lists fill
@@ -396,6 +496,155 @@ local function ad_show_holder_portrait(row, character)
 end
 
 
+------------------------------------------------------------
+-- NO-MIRROR WARNING (1.1.1)
+-- A Magic Items row offered across races whose item is race-locked and
+-- has no mirror (an item of another mod without the mirror record
+-- <key>_diplomacy_tradeable, or a vanilla item newer than the last mirror
+-- run) gets the orange triangle trade_magic_items_no_mirror
+-- (built hidden into the row by tools/build_tabs.js). Same-race-only
+-- items (character limit, dwarf character runes) always arrive and are
+-- never marked. UI only.
+------------------------------------------------------------
+
+local AD_NO_MIRROR_ID = "trade_magic_items_no_mirror"
+local AD_NO_MIRROR_TOOLTIP = "trade_magic_items_no_mirror_tooltip"
+local AD_MIRROR_KEY_SUFFIX = "_diplomacy_tradeable"
+
+-- one faction key per subculture in the world, built on first use
+local ad_race_probes = nil
+
+-- item key -> true / false, for the session
+local ad_race_locked_cache = {}
+
+
+local function ad_build_race_probes()
+    ad_race_probes = {}
+
+    local seen = {}
+    local faction_list = cm:model():world():faction_list()
+
+    for i = 0, faction_list:num_items() - 1 do
+        local faction = faction_list:item_at(i)
+        local subculture = faction:subculture()
+
+        if faction:name() ~= "rebels" and subculture ~= "" and not seen[subculture] then
+            seen[subculture] = true
+            table.insert(ad_race_probes, faction:name())
+        end
+    end
+end
+
+
+-- true when some subculture cannot own the item (its faction set); a
+-- failed probe counts as "can own" (no false alarm)
+function trade_magic_items.is_race_locked(item, key)
+    local cached = ad_race_locked_cache[key]
+
+    if cached ~= nil then
+        return cached
+    end
+
+    if not ad_race_probes then
+        ad_build_race_probes()
+    end
+
+    local locked = false
+
+    for _, faction_key in ipairs(ad_race_probes) do
+        local ok, can_use = pcall(function()
+            return item:Call("AncillaryRecordContext.CanFactionUseAncillary(FactionContextFromKey(\"" .. faction_key .. "\").FactionRecordContext)")
+        end)
+
+        if ok and can_use == false then
+            locked = true
+            break
+        end
+    end
+
+    ad_race_locked_cache[key] = locked
+
+    return locked
+end
+
+
+-- whether the row's item needs the warning
+local function ad_needs_no_mirror_warning(item, key)
+    if string.sub(key, -#AD_MIRROR_KEY_SUFFIX) == AD_MIRROR_KEY_SUFFIX then
+        return false
+    end
+
+    if AD_SAME_RACE_ONLY[key] then
+        return false
+    end
+
+    -- listed across races only without a character limit and outside
+    -- the dwarfs' character rune slot (see the list filters)
+    local limit_ok, limit = pcall(function()
+        return item:Call("AncillaryRecordContext.IncludedAgentSubtypesList.Size")
+    end)
+    local sub_ok, subcategory = pcall(function()
+        return item:Call("AncillaryRecordContext.SubcategoryContext.Subcategory")
+    end)
+
+    if not limit_ok or limit ~= 0 or (sub_ok and subcategory == "character_rune") then
+        return false
+    end
+
+    if not trade_magic_items.is_race_locked(item, key) then
+        return false
+    end
+
+    -- 1.1.2: the mirror record in the database (deal manager)
+    return not trade_magic_items.has_mirror_record(key, cm:get_faction(cm:get_local_faction_name(true)))
+end
+
+
+-- shows or hides the row's triangle; rows are reused, so always both ways
+local function ad_show_no_mirror(row, show)
+    local icon = find_uicomponent(row, AD_NO_MIRROR_ID)
+
+    if not icon then
+        return false
+    end
+
+    if show then
+        local text = common.get_localised_string(AD_NO_MIRROR_TOOLTIP)
+
+        icon:SetTooltipText(text ~= "" and text or AD_NO_MIRROR_TOOLTIP, "", true)
+    end
+
+    icon:SetVisible(show)
+    return true
+end
+
+
+-- the warnings of one column's Magic Items rows (rows_by_key from the row pass)
+local function ad_mark_no_mirror(column_id, rows_by_key)
+    local missing = 0
+
+    for key, rows in pairs(rows_by_key) do
+        for _, entry in ipairs(rows) do
+            if entry.tab == "magic" then
+                local show = false
+
+                if entry.row:GetContextObjectId("CcoCampaignAncillary") then
+                    show = ad_needs_no_mirror_warning(entry.row:GetContextObject("CcoCampaignAncillary"), key)
+                end
+
+                if not ad_show_no_mirror(entry.row, show) then
+                    missing = missing + 1
+                end
+            end
+        end
+    end
+
+    if missing > 0 then
+        trade_magic_items.log("ERROR: " .. column_id .. ": " .. missing .. " magic item rows without the no-mirror icon")
+    end
+end
+
+
 -- what each row stands for, rebuilt on every open:
 -- ad_row_info[column_id][item_id] = { key = <ancillary key>, holder_cqi = <cqi or nil if pooled>,
 --     name = <localised>, rarity = <uniqueness group key>, tab = <tab of its list> }
@@ -509,6 +758,14 @@ local function ad_mark_item_holders(panel, column_id, faction)
     end
 
     trade_magic_items.log(column_id .. ": holders native=" .. native .. ", own portrait=" .. marked .. ", in pool=" .. pooled)
+
+    -- 1.1.1: a failure here must not stop the row pass
+    local warn_ok, warn_err = pcall(ad_mark_no_mirror, column_id, rows_by_key)
+
+    if not warn_ok then
+        trade_magic_items.log("ERROR: no-mirror warnings failed: " .. tostring(warn_err))
+    end
+
     ad_rows_read = true
 end
 

@@ -44,3 +44,4 @@ trade_magic_items_your_banners	Your Banners	false
 trade_magic_items_their_banners	Their Banners	false
 trade_magic_items_your_followers	Your Followers	false
 trade_magic_items_their_followers	Their Followers	false
+trade_magic_items_no_mirror_tooltip	This item has no tradeable copy.||Item will most likely not reach a faction of another race. Mods need to be updated to support it.	false

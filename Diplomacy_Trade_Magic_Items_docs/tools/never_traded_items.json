@@ -1,0 +1,361 @@
+{
+  "comment": "1.1.1 (user, 2026-12-12). keys: unique items run by vanilla campaign scripts, never listed and never mirrored. same_race_only: listed only when both sides can use the original, never mirrored. Read by build_tabs.js and build_diplomacy_tradeable_mirrors.js; copied by hand into AD_NEVER_TRADED / AD_SAME_RACE_ONLY of the screen script. Rare items with faction set all are tradeable: traded as the original they stay in the world, so they never drop twice. Re-check after game patches: findings 7.8.",
+  "keys": [
+    {
+      "key": "wh2_dlc10_dwf_anc_armour_starmetal_plate_caravan",
+      "name": "{{tr:ancillaries_onscreen_name_wh2_dlc10_dwf_anc_armour_starmetal_plate}}",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh2_dlc10_dwf_anc_talisman_the_ankor_chain_caravan",
+      "name": "The Ankor Chain",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh2_dlc13_anc_talisman_stadsraad_key",
+      "name": "Key to the Stadsraad",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_talisman_sylvania_journal",
+      "name": "Stahlberg's Letter",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_weapon_runefang_averland",
+      "name": "Mothers' Ruin",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_weapon_runefang_hochland",
+      "name": "Goblin Bane",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_weapon_runefang_middenland",
+      "name": "The Middenland Runefang",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_weapon_runefang_nordland",
+      "name": "Crow Feeder",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_weapon_runefang_ostermark",
+      "name": "Troll Cleaver",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_weapon_runefang_ostland",
+      "name": "Brain Wounder",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_weapon_runefang_reikland",
+      "name": "Dragon Tooth",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_weapon_runefang_solland",
+      "name": "Grudge Settler",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_weapon_runefang_stirland",
+      "name": "Orc Hewer",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_weapon_runefang_talabecland",
+      "name": "Stone Breaker",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh2_dlc13_anc_weapon_runefang_wissenland",
+      "name": "Blood Bringer",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    },
+    {
+      "key": "wh3_dlc23_anc_convoy_bones_of_the_maw",
+      "name": "Bones of the Maw",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc23_anc_convoy_crown_of_skulls",
+      "name": "Crown of Skulls",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc23_anc_convoy_eternal_servant",
+      "name": "Eternal Servitude",
+      "tab": "followers",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc23_anc_convoy_everchanging_shield",
+      "name": "Mirror Shield",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc23_anc_convoy_everlasting_glacier",
+      "name": "Everlasting Glacier",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc23_anc_convoy_mirror_blade",
+      "name": "Everchanging Blade",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc23_anc_convoy_obedient_mutant",
+      "name": "Obedient Mutant",
+      "tab": "followers",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc23_anc_convoy_orc_shaman",
+      "name": "Orc Shaman",
+      "tab": "followers",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc23_anc_convoy_radiating_spike",
+      "name": "Radiating Spike",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc23_anc_convoy_ring_of_thorns",
+      "name": "Ring of Thorns",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc23_anc_convoy_spiked_whip",
+      "name": "Spiked Whip",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc25_anc_weapon_experimental_explosive_caravan",
+      "name": "{{tr:unit_abilities_onscreen_name_wh3_dlc25_weapon_abilities_experimental_explosive}}",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_dlc29_anc_nag_follower_nameless_mortarch",
+      "name": "The Nameless",
+      "tab": "followers",
+      "reason": "wh3_dlc29_nag_mortarchs.lua: Nagash mortarchs: the Nameless mortarch is found by the character holding this follower (has_ancillary)"
+    },
+    {
+      "key": "wh3_main_anc_armour_pirate_armour",
+      "name": "Armour of the Oceans",
+      "tab": "magic",
+      "reason": "mc_peg_street_pawnshop.lua: Peg Street Pawnshop: offered for purchase while the faction lacks it (ancillary_exists); traded away, it can be bought again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_bejewelled_dagger",
+      "name": "Bejewelled Dagger",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_frost_wyrm_skull",
+      "name": "Frost Wyrm Skull",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_frozen_pendant",
+      "name": "Frozen Pendant",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_grant_of_land",
+      "name": "Grant of Land",
+      "tab": "followers",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_gryphon_legion_lance",
+      "name": "Gryphon Legion Lance",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_luminark_lens",
+      "name": "Luminark Lens",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_mantle_of_damsel_elena",
+      "name": "Mantle of Damsel Elena",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_sky_titan_relic",
+      "name": "Sky Titan Relic",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_spy_in_court",
+      "name": "Spy in Court",
+      "tab": "followers",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_statue_of_zharr",
+      "name": "Statue of Zharr",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_von_carstein_blade",
+      "name": "Von Carstein Blade",
+      "tab": "magic",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_caravan_warrant_of_trade",
+      "name": "Warrant of Trade",
+      "tab": "followers",
+      "reason": "wh3_campaign_caravans_core.lua: Caravans: owning the reward marks the destination as visited (ancillary_exists); traded away, the reward is given again"
+    },
+    {
+      "key": "wh3_main_anc_enchanted_item_book_of_khorne",
+      "name": "The Burning Books of Khorne",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: Books of Khorne chain: the next volume drops only while no copy exists in the world, the full set is removed for a dilemma"
+    },
+    {
+      "key": "wh3_main_anc_enchanted_item_book_of_khorne_1",
+      "name": "{{tr:ancillaries_onscreen_name_wh3_main_anc_enchanted_item_book_of_khorne_1_k}}",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: Rare items: drop only while no copy exists in the world (world ancillary_exists); a mirror elsewhere would let the original drop again; Books of Khorne chain removes them"
+    },
+    {
+      "key": "wh3_main_anc_enchanted_item_book_of_khorne_1_k",
+      "name": "Burning Book of Khorne - Vol. 1 & 2",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: Rare items: drop only while no copy exists in the world (world ancillary_exists); a mirror elsewhere would let the original drop again; Books of Khorne chain removes them"
+    },
+    {
+      "key": "wh3_main_anc_enchanted_item_book_of_khorne_2",
+      "name": "{{tr:ancillaries_onscreen_name_wh3_main_anc_enchanted_item_book_of_khorne_2_k}}",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: Books of Khorne chain (key built as \"book_of_khorne_\"..i): the next volume drops only while no copy exists in the world, the full set is removed for a dilemma"
+    },
+    {
+      "key": "wh3_main_anc_enchanted_item_book_of_khorne_2_k",
+      "name": "Burning Book of Khorne - Vol. 3 & 4",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: Books of Khorne chain (key built as \"book_of_khorne_\"..i): the next volume drops only while no copy exists in the world, the full set is removed for a dilemma"
+    },
+    {
+      "key": "wh3_main_anc_enchanted_item_book_of_khorne_3",
+      "name": "{{tr:ancillaries_onscreen_name_wh3_main_anc_enchanted_item_book_of_khorne_3_k}}",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: Books of Khorne chain (key built as \"book_of_khorne_\"..i): the next volume drops only while no copy exists in the world, the full set is removed for a dilemma"
+    },
+    {
+      "key": "wh3_main_anc_enchanted_item_book_of_khorne_3_k",
+      "name": "Burning Book of Khorne - Vol. 5 & 6",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: Books of Khorne chain (key built as \"book_of_khorne_\"..i): the next volume drops only while no copy exists in the world, the full set is removed for a dilemma"
+    },
+    {
+      "key": "wh3_main_anc_enchanted_item_book_of_khorne_4",
+      "name": "{{tr:ancillaries_onscreen_name_wh3_main_anc_enchanted_item_book_of_khorne_4_k}}",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: Books of Khorne chain: the next volume drops only while no copy exists in the world, the full set is removed for a dilemma"
+    },
+    {
+      "key": "wh3_main_anc_enchanted_item_book_of_khorne_4_k",
+      "name": "Burning Book of Khorne - Vol. 7 & 8",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: Books of Khorne chain: the next volume drops only while no copy exists in the world, the full set is removed for a dilemma"
+    },
+    {
+      "key": "wh3_main_anc_enchanted_item_book_of_khorne_k",
+      "name": "{{tr:ancillaries_onscreen_name_wh3_main_anc_enchanted_item_book_of_khorne}}",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: Books of Khorne chain: the next volume drops only while no copy exists in the world, the full set is removed for a dilemma"
+    },
+    {
+      "key": "wh3_main_anc_follower_personal_sycophant",
+      "name": "Personal Sycophant",
+      "tab": "followers",
+      "reason": "wh3_realm_slaanesh.lua: Realm of Slaanesh: given while the faction lacks it, after force_remove_ancillary_from_faction on every faction"
+    },
+    {
+      "key": "wh3_main_anc_follower_the_dark_princes_paramour",
+      "name": "The Dark Prince’s Paramour",
+      "tab": "followers",
+      "reason": "wh3_realm_slaanesh.lua: Realm of Slaanesh: given while the faction lacks it, after force_remove_ancillary_from_faction on every faction"
+    },
+    {
+      "key": "wh3_main_anc_talisman_pirate_talisman",
+      "name": "Sea Shanty Talisman",
+      "tab": "magic",
+      "reason": "mc_peg_street_pawnshop.lua: Peg Street Pawnshop: offered for purchase while the faction lacks it (ancillary_exists); traded away, it can be bought again"
+    },
+    {
+      "key": "wh3_main_anc_weapon_pirate_sword",
+      "name": "The Baron's Blade",
+      "tab": "magic",
+      "reason": "mc_peg_street_pawnshop.lua: Peg Street Pawnshop: offered for purchase while the faction lacks it (ancillary_exists); traded away, it can be bought again"
+    },
+    {
+      "key": "wh3_main_anc_weapon_slaaneshs_blade",
+      "name": "Slaanesh’s Blade",
+      "tab": "magic",
+      "reason": "wh3_realm_slaanesh.lua: Realm of Slaanesh: given while the faction lacks it, after force_remove_ancillary_from_faction on every faction"
+    },
+    {
+      "key": "wh_main_anc_weapon_the_middenland_runefang",
+      "name": "The Middenland Runefang",
+      "tab": "magic",
+      "reason": "wh2_dlc13_empire_politics.lua: Empire politics: given to an elector faction while it lacks it (ancillary_exists), taken back with force_remove_ancillary_from_faction when the province is lost"
+    }
+  ],
+  "same_race_only": [
+    {
+      "key": "wh2_main_anc_weapon_the_fellblade",
+      "name": "The Fellblade",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: drops only while no copy exists in the world; race-locked, so a mirror at another race would let the original drop again. Traded as the original within the race only (user, 2026-12-12)"
+    },
+    {
+      "key": "wh3_main_anc_enchanted_item_idol_zak_aloooog",
+      "name": "Idol of Zak-Aloooog",
+      "tab": "magic",
+      "reason": "wh3_campaign_rare_items.lua: drops only while no copy exists in the world; race-locked, so a mirror at another race would let the original drop again. Traded as the original within the race only (user, 2026-12-12)"
+    }
+  ]
+}

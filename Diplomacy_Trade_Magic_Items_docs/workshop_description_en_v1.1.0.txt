@@ -1,0 +1,109 @@
+[b]Playing as the mighty Dawi, ever wanted to fully equip your Empire friend in the finest dwarfen steel, crafted at the Forge?
+— Me too! That's why I made this mod.[/b]
+
+[h2]📜 Features[/h2]
+[list]
+[*]A new diplomatic action that allows you to trade magic items, banners and followers with other factions, AI or player.
+[*]Offer your items, demand theirs and balance the deal with a payment on either side.
+[*]Three tabs in the trade window: Magic Items, Banners and Followers.
+[*]The AI evaluates your offer much like vanilla diplomacy does; between players it is a straight offer and counteroffer.
+[*]Vanilla diplomacy stays as it is: nothing is removed or replaced.
+[/list]
+[b]Where to find the new mechanic:[/b] Open diplomacy with any faction. A new [b]Trade Magic Items & Ancillaries[/b] button sits in the row of diplomatic actions, next to Payments and Trade Settlement.
+
+[h2]👥 Multiplayer support[/h2]
+Player-to-player trading is the reason this mod exists in the first place, so it is fully supported. Tested by me and my co-op teammate over several multiplayer sessions.
+[list]
+[*][b]Sequential turns: guaranteed to work.[/b] If you run into any problems here, I'm sure I can fix them.
+[*][b]Simultaneous turns: works, but at your own risk.[/b] The main risk is trading while another player is in diplomacy (see Known issues in the Bug reports discussion). Avoid that and it should work well.
+[*]Your proposal to the other player will bring them into the trade window, where you exchange counteroffers until one of you accepts or declines.
+[/list]
+
+[h2]⚖️ Rules[/h2]
+[list]
+[*][b]Magic Items:[/b] weapons, armour, talismans, enchanted items and arcane items of [b]Common, Uncommon, Rare and Crafted[/b] rarity, from the pool or worn by a character. Tradeable with any faction.
+[*][b]Banners and followers:[/b] tradeable only between factions that can use them (same or similar race, e.g. Empire, Kislev and Bretonnia share followers). The basic banners can be traded with anyone.
+[*][b]Same race only:[/b] Dwarf runes and items for specific character types, e.g. ones only Warlock Engineers can equip.
+[*][b]Not tradeable:[/b] unique items, items that only named characters can equip, race mechanics like Beastmen gifts or Chaos marks, and items that can't be transferred.
+[*][b]No trading at war.[/b] The button is greyed out until you make peace. Otherwise it shows up whenever the vanilla deal buttons do.
+[*][b]Deals in the trade window are completed in that same window.[/b] Once accepted, the items and payment change hands right away. A deal can't be combined with vanilla proposals like peace or an alliance due to engine limitations.
+[*][b]At least one item[/b] must be in the deal. Payment you demand is limited by their treasury, payment you offer by yours.
+[*][b]Relations bonus[/b] for both sides after a deal: +10 (small gift), or +20 (medium gift) if the deal's total rarity points (both sides) reach 35 or more.
+[/list]
+
+[h2]🔧 Compatibility[/h2]
+[list]
+[*]No vanilla files or tables are replaced. Should work with most mods.
+[*]Mods that rebuild the diplomacy screen may interfere with the button.
+[*]Magic items from other mods are tradeable only if they aren't race-locked. Race-locked items won't transfer unless their mod is adapted to work with this mod (see For Modders).
+[*]Banners and followers from other mods should work without issues.
+[*]Can be added to an ongoing campaign.
+[*]Up to date with game patch 9.0.5. After a game update, better wait for a mod update: it contains copies of some of the original items, and they need to be updated too if CA changes any magic items.
+[/list]
+
+[h2]🧮 AI deal evaluation: numbers breakdown[/h2]
+The AI agrees when the total ([b]Diplomatic treaty[/b]) is [b]0 or more[/b]. Values:
+
+[b]Economic value[/b] - payment: 1 point per 1,000.
+
+[b]Rarity[/b] - each rarity has its own point value. Magic items: Common 2.5, Uncommon 6, Rare 14.4, Crafted 20. Each step is a bit more than double, so trading items doesn't make the item fusing mechanic useless. Banners and followers: Common 2, Uncommon 4, Rare 8.
+
+[b]Belongs to their characters[/b] - an item worn by one of their characters costs 30% more. AI factions are less willing to give away items they need.
+
+[b]Diplomatic prospects[/b] - relations change the price of their items by a percentage: minus is cheaper for you, plus is dearer. Counts only when you demand their items.
+[b]Order factions:[/b]
+[list]
+[*][b]Likes you:[/b] ≥300: -25%, ≥200: -20%, ≥150: -15%, ≥100: -10%, ≥50: -5%, ≥25: 0%
+[*][b]Neutral:[/b] >-25 and <25: +5%
+[*][b]Dislikes you:[/b] ≤-25: +10%, ≤-50: +20%, ≤-100: +35%, ≤-150: +50%, ≤-200: +70%, ≤-300: +100%
+[/list]
+[b]Destruction factions:[/b] smaller penalties that start later, but smaller discounts too.
+[list]
+[*][b]Likes you:[/b] ≥300: -12.5%, ≥200: -10%, ≥150: -7.5%, ≥100: -5%, ≥50: -2.5%, ≥25: 0%
+[*][b]Neutral:[/b] >-25 and <25: 0%
+[*][b]Dislikes you:[/b] ≤-25: 0%, ≤-50: +5%, ≤-100: +10%, ≤-150: +20%, ≤-200: +30%, ≤-300: +50%
+[/list]
+
+[b]Recently traded with this faction[/b] - selling back what you bought from them, or buying back what a player sold them, costs half the item's rarity points more, fading to 0 over 10 turns.
+
+[b]Deals frequency[/b] - an AI faction that traded items lately, with any player, is less willing to accept new deals: -5 after its first deal, then doubling with each one (-10, -20, -40...). Gone after 15 turns without a deal.
+
+Deals between players have no recently traded or deals frequency penalties.
+
+[h2]⚙️ Settings (MCT)[/h2]
+The mod supports [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2927955021]Mod Configuration Tool (MCT)[/url]. With it installed, you can change any balance value above.
+MCT is fully optional: without it, the mod uses the default values.
+[list]
+[*][b]Trade agreement rule[/b] (off by default): trade only with factions you have a trade agreement with. Without one, the button is greyed out.
+[/list]
+
+[h2]🛠 For Modders[/h2]
+[b]Localisation:[/b] the mod has three loc files:
+[list]
+[*][i]text/diplomacy_trade_magic_items.loc[/i] - the mod's own texts.
+[*][i]text/diplomacy_tradeable_magic_items_mirror.loc[/i] - names and descriptions of the tradeable copies. It's basically an exact copy of the original items: each key is a vanilla key + [i]_diplomacy_tradeable[/i] suffix, so take the key without the suffix, find its original localisation text and copy it to the new key.
+[*][i]text/diplomacy_trade_magic_items_mct.loc[/i] - the MCT settings page texts.
+[/list]
+
+[b]Want your mod's items to be tradeable with this mod?[/b]
+[list]
+[*]They are tradeable by default if they aren't race-locked.
+[*]Otherwise, message me and I'll explain the setup.
+[/list]
+
+[h2]📝 Future plans[/h2]
+[list]
+[*][b]Native diplomacy integration.[/b] Initially I wanted this mod to be a part of the native diplomacy offers, but all offers are calculated by the engine, out of modders' reach. If CA ever opens that up in the API, I'll rebuild the mod to be a part of native deals. Imagine selling your last pair of trousers for peace with a faction you are at war with!
+[*][b]Balancing and bug fixing[/b] based on your feedback.
+[*][b]Your ideas.[/b] Got one? Share it in the "Place for your ideas" discussion. If it sparks something and fits the project, it may make it into the mod.
+[/list]
+
+[h2]🙏 Special Thanks[/h2]
+[list]
+[*]To my dear friend [img]https://i.postimg.cc/85cGjG0c/talsin-banner.png[/img][url=https://steamcommunity.com/id/richtill]richtill[/url], who helped me a lot with the balancing and testing of this mod.
+[*]To my father, who believed in me.
+[/list]
+
+[h2]☕ Tips[/h2]
+If you enjoy the mod and want to support its future updates you can do it through
+[url=https://revolut.me/mikhail_bogomolov]Revolut[/url] or [url=https://paypal.me/bazulgarmods]PayPal[/url]

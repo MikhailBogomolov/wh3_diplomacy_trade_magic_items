@@ -46,14 +46,15 @@ end
 
 
 add("rules", "trade_agreement_only", "checkbox", { "trade_agreement_only" })
+add("rules", "trade_unique_items", "checkbox", { "trade_unique_items" })
 
 add("prices", "payment_per_point", "positive", { "payment_per_point" })
 
-for _, rarity in ipairs({ "common", "uncommon", "rare", "crafted" }) do
+for _, rarity in ipairs({ "common", "uncommon", "rare", "crafted", "unique" }) do
     add("items", "item_" .. rarity, "non_negative", { "item_points", rarity }, "rarity_" .. rarity)
 end
 
-for _, rarity in ipairs({ "common", "uncommon", "rare" }) do
+for _, rarity in ipairs({ "common", "uncommon", "rare", "unique" }) do
     add("ancillaries", "ancillary_" .. rarity, "non_negative", { "ancillary_points", rarity }, "rarity_" .. rarity)
 end
 

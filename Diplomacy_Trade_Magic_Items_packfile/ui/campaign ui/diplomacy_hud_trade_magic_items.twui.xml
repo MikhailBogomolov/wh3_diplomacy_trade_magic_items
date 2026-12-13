@@ -9,7 +9,7 @@
 				<offer_demand_parent this="8479F232-E5DC-9649-231F0482A7DECEC2">
 					<list_offers this="D2CF52EC-B5CA-2E36-74961DAA3FD0ACE3">
 						<offers_title this="1B0500B3-FE49-2F59-5181991BFAD8264A"/>
-						<view_magic this="19D933B4-434B-A7FD-DBF23A7EE8CE30E5">
+						<view_magic this="C0F3DE00-0C53-0FFD-236B4439ADE3BF23">
 							<list_clip this="C0436384-A090-D858-A1B99D05BCD4031E">
 								<list_box this="B1D4D224-6BD4-984A-1A84ACC286B49454">
 									<magic_items_list this="32CDAD0D-C849-4C4E-8DFAF4AE1B8BF72B">
@@ -21,6 +21,7 @@
 												<magic_effect this="8C1CFA58-ED52-4F2A-A4A864366C7E299C"/>
 												<equipment_items_frame this="309158C0-703E-40B2-9D1B63E029B7FD7A">
 													<dy_icon this="72641023-A4F4-4BA7-9B45EC0F4F331943"/>
+													<trade_magic_items_no_mirror this="C12357B2-AF79-F419-54646042FAAC186D"/>
 												</equipment_items_frame>
 												<cooldown this="21AFB911-6565-4E3E-88D88DDD4B043F38"/>
 												<assigned_char_portrait this="A55C4125-F636-46BB-A08F9EDD724C7B15">
@@ -40,81 +41,81 @@
 								<bottom this="6C30B9A9-8A38-952E-B63097A72451E3A3"/>
 							</vslider>
 						</view_magic>
-						<view_banners this="4CDAE376-76F2-4082-2C4D2A91DAC5D0EC">
-							<list_clip this="74BF7362-ADCD-457D-8EF9BDBFBCFC9987">
-								<list_box this="A1BE59F7-8D13-11CE-8E257418869A2614">
-									<banners_list this="4BE40FC1-26AD-3975-8BC37E86F9C7B57C">
-										<template_item_holder this="3D0BBAAC-3708-0DC0-2A9BFE2359D76665">
-											<checkbox_toggle this="984CA017-05EE-CAA8-31EEEB1004385636"/>
-											<ancillary_entry this="0953772E-368A-31FC-0078F02BCE8633D8">
-												<dy_label this="D59533A3-B1E6-26D7-BFE1CD8D86FF4A98"/>
-												<dy_name this="435553B8-DB51-E1A0-7589F2BD5E3E97BC"/>
-												<magic_effect this="8AA53972-F923-D474-E3DE5621F1548938"/>
-												<equipment_items_frame this="9CA212FE-6BE5-B38B-8BF303289C65D15B">
-													<dy_icon this="6F571D28-861D-05BB-F9BBA0808939A669"/>
+						<view_banners this="46D8DC04-E8B9-63D0-624B793934FF7185">
+							<list_clip this="E8476E9C-FEE5-C4DF-729883A5481F6351">
+								<list_box this="7A59D71E-5B7F-2F0A-0DD4BE8FEF6E75C6">
+									<banners_list this="0A100C8B-9353-9A40-210BCC3149C6B6AA">
+										<template_item_holder this="FD807556-1140-469D-BFD6CEE21A0E355D">
+											<checkbox_toggle this="7A15E99D-3CBC-1218-BEDB258D23A5DA85"/>
+											<ancillary_entry this="CF624F91-A995-755D-006D6D29E3735148">
+												<dy_label this="68D5805B-C8B5-980F-5C5A174BAF223318"/>
+												<dy_name this="4A3F6E57-6535-A466-C975C5CECB4073E7"/>
+												<magic_effect this="64BDC3DB-6E67-8324-346BE403D3052B29"/>
+												<equipment_items_frame this="3043DD8F-F9E5-F505-6D9FCE182F6BA172">
+													<dy_icon this="7223776B-CEA2-2567-9DC6D915794EC00C"/>
 												</equipment_items_frame>
-												<cooldown this="EBB32BBC-5E13-8367-14D79D07DFA75204"/>
-												<assigned_char_portrait this="A32C9018-30C2-4770-B90B8D5689004134">
-													<forces_icon this="CCF6F6F8-432B-09B8-CF8D8CB52FD1442F"/>
+												<cooldown this="B79C67D9-816D-CD64-93875F6AF69F0937"/>
+												<assigned_char_portrait this="F3E035FC-967A-ADEC-00CD39BD422A886B">
+													<forces_icon this="0E45E9FC-E40C-EFD9-2F9DB5944A24D65F"/>
 												</assigned_char_portrait>
-												<dy_set_icon this="A862B425-D3EC-CBE7-FD08C803D498A741"/>
+												<dy_set_icon this="56ECCD95-6EE9-20CE-75995BBED7CD5EB0"/>
 											</ancillary_entry>
 										</template_item_holder>
 									</banners_list>
 								</list_box>
 							</list_clip>
-							<vslider this="34C25A8E-932D-BE52-6E12A6038E208BAC">
-								<frame_top this="3F7D8585-4AB5-6AA1-BFFC9F3D4144E13B"/>
-								<frame_bottom this="0AAB4F9F-31D9-010D-14BEEA58AA1D3A9A"/>
-								<handle this="A5FA66EF-4349-BD2F-835C4B7F03393DAD"/>
-								<top this="933E6C47-05A1-1144-45A78C4FB5AB7B23"/>
-								<bottom this="27054B3C-09EF-9FA3-585A2CFE3F55020B"/>
+							<vslider this="E302545B-A54E-0239-6043504F60E4DFF9">
+								<frame_top this="71AEAC71-A8CF-0E2F-12F90BA785FB4D0D"/>
+								<frame_bottom this="09852F5F-62EC-891C-C30D975A547EA623"/>
+								<handle this="C489B65C-4940-0154-7C908D8693879207"/>
+								<top this="92281BCE-7401-0832-E052E96CF2AF8898"/>
+								<bottom this="6338C185-AC37-AC97-00B40BFA07E30CB5"/>
 							</vslider>
 						</view_banners>
-						<view_followers this="6D916C14-70B5-AE7A-45D9F06F79B41DC6">
-							<list_clip this="18617F5C-0E5B-715C-0E0FA2E6ED89F3BC">
-								<list_box this="352AE2AA-D1AB-9DF7-367EBC1CC58C3595">
-									<followers_list this="6E8CA254-46B2-A14C-2E4EB599B0B01CA5">
-										<template_item_holder this="0A9F6ADA-652D-71BD-C46A8E6BDBC00EDE">
-											<checkbox_toggle this="458D3E70-936C-FF45-6889AEF212D41263"/>
-											<ancillary_entry this="7C225DB0-A53C-3E4E-950A815C8DEB7FF8">
-												<dy_label this="DD0B7AB3-E88F-560D-8309950129CA3A13"/>
-												<dy_name this="A16D87DB-383E-BE58-9FE3B4C6F2E90CF9"/>
-												<magic_effect this="A07C8C0F-C98E-6D1E-C7F2603862624C2D"/>
-												<equipment_items_frame this="13CF5734-4146-1EFC-9B5032F0DBB2625E">
-													<dy_icon this="E85662DD-410D-B9A9-160D4D9590FA3248"/>
+						<view_followers this="ABE3B3C0-999D-1650-56E6C5988809993D">
+							<list_clip this="34152314-0D4C-6634-16B79E952D883D0A">
+								<list_box this="5B4A4EC0-F309-9728-0F7D9E2F3EC4083A">
+									<followers_list this="DF886316-1BF9-F881-1798F173F80E6717">
+										<template_item_holder this="B3471215-6B74-0500-FEDBA85CE404A65C">
+											<checkbox_toggle this="FEF04CA0-16C8-13BB-8B9D995D3F026E1D"/>
+											<ancillary_entry this="762D3C7B-596C-8793-40AEAADDD193A552">
+												<dy_label this="C151A2EE-4ABD-EBD3-47D97AD42A405BD1"/>
+												<dy_name this="2AA42186-6E1E-AC26-C70709071A2302C1"/>
+												<magic_effect this="BA6DFCFC-EA9B-AC3E-A06F7BD0472B14BF"/>
+												<equipment_items_frame this="64159AAD-4F9C-5142-47F44E110D120687">
+													<dy_icon this="06AC5C01-02F8-16B9-EDCADD7A46E20A06"/>
 												</equipment_items_frame>
-												<cooldown this="78F6E1BE-5848-95FB-2238FCC2D82BECAF"/>
-												<assigned_char_portrait this="D0FED86E-96FB-A922-2C6D7A4A3C98D070">
-													<forces_icon this="0E3CE402-6C1A-ED93-04938AF32422E7BD"/>
+												<cooldown this="9070DED9-90D6-739A-0F30AE1D1EC7DD13"/>
+												<assigned_char_portrait this="92C1F696-55A0-4D4D-D43BFE059AAA84B0">
+													<forces_icon this="BCB59617-3848-089A-BF8835F06F5AE8AE"/>
 												</assigned_char_portrait>
-												<dy_set_icon this="21170238-B07D-F25F-8D1437136FFFC444"/>
+												<dy_set_icon this="79403C76-0F97-FE21-517E7158A6339396"/>
 											</ancillary_entry>
 										</template_item_holder>
 									</followers_list>
 								</list_box>
 							</list_clip>
-							<vslider this="8F7EBCB1-B090-CCBF-39EC147554D7626A">
-								<frame_top this="A99E3487-5E09-E282-1A0F17B602105301"/>
-								<frame_bottom this="4ABE3CAE-0A16-8FCC-828E77E62CA5CC2F"/>
-								<handle this="687ED4A0-0164-C02D-8A25C3CE98423709"/>
-								<top this="A179CA95-3921-E8C6-5BC688E1704DE104"/>
-								<bottom this="113D66E4-21C8-5995-0F076C5B8FB816B0"/>
+							<vslider this="BF34B4A4-8D1F-D4E1-01C9EEE28835535A">
+								<frame_top this="F5B3DB78-7BED-8B41-C07D2ED2A46974AE"/>
+								<frame_bottom this="44C79B99-9736-1D2B-5867E38658ECBE51"/>
+								<handle this="15979915-B9C3-B605-538F0505F9A19CCB"/>
+								<top this="643143BA-A427-E57A-9B6BB49097EC088E"/>
+								<bottom this="944C930E-1F35-C1B3-FED121213D5B820B"/>
 							</vslider>
 						</view_followers>
 					</list_offers>
 				</offer_demand_parent>
-				<tab_magic_items this="F6FB7AC2-5243-9D70-18B4D7FB713866ED">
-					<button_flame this="2019A099-EA3E-FF8D-0A63E467FE20BDAE"/>
-					<button_txt this="CFAE3688-D869-F479-B70EDBACD9DEB186"/>
+				<tab_magic_items this="C47388A0-7EA8-5B06-BC8A067A4C6794E2">
+					<button_flame this="BE8B61AD-E672-48E4-111918DB0EFAD63B"/>
+					<button_txt this="F97F4CF7-6170-42D8-99A2A411619CD271"/>
 				</tab_magic_items>
-				<tab_banners this="E0C5A33E-78D0-3996-51B7345EA282D23C">
-					<button_flame this="6F089C1E-4E7F-263D-F7901E18901E1AFF"/>
-					<button_txt this="64619A31-68F0-7522-5C8CE872B972AB13"/>
+				<tab_banners this="A83596A1-521D-B6FA-F770752A40BEA581">
+					<button_flame this="A75C8A47-F0E0-878F-8BE3A39163C6DA45"/>
+					<button_txt this="AAEAE805-A6FE-E27C-582AB2FBAEF94420"/>
 				</tab_banners>
-				<tab_followers this="00016301-ACE3-300A-F93BF6EC8E5A1BF5">
-					<button_flame this="795F372C-7344-F865-EF9A5AB2B654BEFD"/>
-					<button_txt this="2E95148F-84C3-3F40-DD4600094D0A1F7C"/>
+				<tab_followers this="0EC3EBE0-F786-F32B-E4FCE0FF08AE9BF8">
+					<button_flame this="89E27C36-2C95-5176-C05C81031B681BC4"/>
+					<button_txt this="5AD3F900-DC86-522D-65DE5B13F8E099FA"/>
 				</tab_followers>
 				<small_bar this="27F3CFEF-19C0-8D13-7CBBC3F27C268727"/>
 				<dy_treasury this="B61E5478-A788-44B6-8E0FBB3AEEED3CB4">
@@ -3265,23 +3266,23 @@
 			</states>
 		</r_arrow_amount>
 		<view_magic
-			this="19D933B4-434B-A7FD-DBF23A7EE8CE30E5"
+			this="C0F3DE00-0C53-0FFD-236B4439ADE3BF23"
 			id="view_magic"
 			docking="Top Left"
 			tooltipslocalised="true"
-			uniqueguid="19D933B4-434B-A7FD-DBF23A7EE8CE30E5"
-			currentstate="BE0D6E12-60FE-3766-142437A15AB0AE35">
+			uniqueguid="C0F3DE00-0C53-0FFD-236B4439ADE3BF23"
+			currentstate="1D7687DB-1BB8-99A1-719F8D46C7C8BDA6">
 			<callbackwithcontextlist>
 				<callback_with_context callback_id="Listview"/>
 			</callbackwithcontextlist>
 			<states>
 				<newstate
-					this="BE0D6E12-60FE-3766-142437A15AB0AE35"
+					this="1D7687DB-1BB8-99A1-719F8D46C7C8BDA6"
 					name="NewState"
 					width="350"
 					height="290"
 					interactive="true"
-					uniqueguid="BE0D6E12-60FE-3766-142437A15AB0AE35"/>
+					uniqueguid="1D7687DB-1BB8-99A1-719F8D46C7C8BDA6"/>
 			</states>
 		</view_magic>
 		<list_clip
@@ -3357,7 +3358,7 @@
 				<callback_with_context
 					callback_id="List"
 					context_object_id="CcoCampaignFaction"
-					context_function_id="AncillaryList.Filter(AncillaryRecordContext.CategoryContext.IsHidden == false &amp;&amp; AncillaryRecordContext.CategoryContext.Category != &quot;general&quot; &amp;&amp; AncillaryRecordContext.CategoryContext.Category != &quot;mount&quot; &amp;&amp; AncillaryRecordContext.Transferrable == true &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique_fusable&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh2_dlc17_anc_group_rune&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap_upgraded&quot; &amp;&amp; ((AncillaryRecordContext.SubcategoryContext.Subcategory != &quot;character_rune&quot; &amp;&amp; AncillaryRecordContext.IncludedAgentSubtypesList.Size == 0) || (AncillaryRecordContext.CanFactionUseAncillary(PlayersFaction.FactionRecordContext) &amp;&amp; AncillaryRecordContext.CanFactionUseAncillary(FactionContextFromKey(ScriptObjectContext(&quot;trade_magic_items_partner&quot;).StringValue).FactionRecordContext))))">
+					context_function_id="AncillaryList.Filter(AncillaryRecordContext.CategoryContext.IsHidden == false &amp;&amp; AncillaryRecordContext.CategoryContext.Category != &quot;general&quot; &amp;&amp; AncillaryRecordContext.CategoryContext.Category != &quot;mount&quot; &amp;&amp; AncillaryRecordContext.Transferrable == true &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique_fusable&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap_upgraded&quot; &amp;&amp; (AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique&quot; || (ScriptObjectContext(&quot;trade_magic_items_allow_unique&quot;).StringValue == &quot;1&quot; &amp;&amp; (AncillaryRecordContext.IncludedAgentSubtypesList.Size == 0 || AncillaryRecordContext.IncludedAgentSubtypesList.Any(AutoGenerate == true)))) &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc10_dwf_anc_armour_starmetal_plate_caravan&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc10_dwf_anc_talisman_the_ankor_chain_caravan&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_talisman_stadsraad_key&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_talisman_sylvania_journal&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_averland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_hochland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_middenland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_nordland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_ostermark&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_ostland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_reikland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_solland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_stirland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_talabecland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_wissenland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_bones_of_the_maw&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_crown_of_skulls&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_eternal_servant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_everchanging_shield&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_everlasting_glacier&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_mirror_blade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_obedient_mutant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_orc_shaman&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_radiating_spike&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_ring_of_thorns&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_spiked_whip&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc25_anc_weapon_experimental_explosive_caravan&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc29_anc_nag_follower_nameless_mortarch&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_armour_pirate_armour&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_bejewelled_dagger&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_frost_wyrm_skull&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_frozen_pendant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_grant_of_land&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_gryphon_legion_lance&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_luminark_lens&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_mantle_of_damsel_elena&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_sky_titan_relic&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_spy_in_court&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_statue_of_zharr&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_von_carstein_blade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_warrant_of_trade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_1&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_1_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_2&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_2_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_3&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_3_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_4&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_4_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_follower_personal_sycophant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_follower_the_dark_princes_paramour&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_talisman_pirate_talisman&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_weapon_pirate_sword&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_weapon_slaaneshs_blade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh_main_anc_weapon_the_middenland_runefang&quot; &amp;&amp; ((AncillaryRecordContext.SubcategoryContext.Subcategory != &quot;character_rune&quot; &amp;&amp; AncillaryRecordContext.IncludedAgentSubtypesList.Size == 0 &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_main_anc_weapon_the_fellblade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_idol_zak_aloooog&quot;) || (AncillaryRecordContext.CanFactionUseAncillary(PlayersFaction.FactionRecordContext) &amp;&amp; AncillaryRecordContext.CanFactionUseAncillary(FactionContextFromKey(ScriptObjectContext(&quot;trade_magic_items_partner&quot;).StringValue).FactionRecordContext))))">
 					<child_m_user_properties>
 						<property
 							name="event1"
@@ -4471,73 +4472,114 @@
 				<element value="ui/skins/default/slider_vertical_bottom_hover.png"/>
 			</override_images>
 		</bottom>
+		<trade_magic_items_no_mirror
+			this="C12357B2-AF79-F419-54646042FAAC186D"
+			id="trade_magic_items_no_mirror"
+			docking="Center"
+			dock_offset="0.00,-3.00"
+			visible="false"
+			priority="60"
+			tooltipslocalised="true"
+			uniqueguid="C12357B2-AF79-F419-54646042FAAC186D"
+			currentstate="C60139B0-47BD-EB4D-01411DA207A09E0B"
+			defaultstate="C60139B0-47BD-EB4D-01411DA207A09E0B">
+			<userproperties>
+				<property
+					name="dynamic_child"
+					value="1"/>
+			</userproperties>
+			<componentimages>
+				<component_image
+					this="02613EFA-2615-AE90-77315F2A9063A143"
+					uniqueguid="02613EFA-2615-AE90-77315F2A9063A143"
+					imagepath="ui/skins/default/popup_alert.png"/>
+			</componentimages>
+			<states>
+				<default
+					this="C60139B0-47BD-EB4D-01411DA207A09E0B"
+					name="default"
+					width="40"
+					height="34"
+					interactive="true"
+					uniqueguid="C60139B0-47BD-EB4D-01411DA207A09E0B">
+					<imagemetrics>
+						<image
+							this="92DE096F-D980-CBC3-C845FBC4F4735618"
+							uniqueguid="92DE096F-D980-CBC3-C845FBC4F4735618"
+							componentimage="02613EFA-2615-AE90-77315F2A9063A143"
+							width="40"
+							height="34"/>
+					</imagemetrics>
+				</default>
+			</states>
+		</trade_magic_items_no_mirror>
 		<view_banners
-			this="4CDAE376-76F2-4082-2C4D2A91DAC5D0EC"
+			this="46D8DC04-E8B9-63D0-624B793934FF7185"
 			id="view_banners"
 			docking="Top Left"
 			tooltipslocalised="true"
-			uniqueguid="4CDAE376-76F2-4082-2C4D2A91DAC5D0EC"
-			currentstate="85FA8DBA-F86C-BA67-8B9287BB2A0E5ABD">
+			uniqueguid="46D8DC04-E8B9-63D0-624B793934FF7185"
+			currentstate="63005C24-C1A1-196B-A3FC45963DF0D6A3">
 			<callbackwithcontextlist>
 				<callback_with_context callback_id="Listview"/>
 			</callbackwithcontextlist>
 			<states>
 				<newstate
-					this="85FA8DBA-F86C-BA67-8B9287BB2A0E5ABD"
+					this="63005C24-C1A1-196B-A3FC45963DF0D6A3"
 					name="NewState"
 					width="350"
 					height="290"
 					interactive="true"
-					uniqueguid="85FA8DBA-F86C-BA67-8B9287BB2A0E5ABD"/>
+					uniqueguid="63005C24-C1A1-196B-A3FC45963DF0D6A3"/>
 			</states>
 		</view_banners>
 		<list_clip
-			this="74BF7362-ADCD-457D-8EF9BDBFBCFC9987"
+			this="E8476E9C-FEE5-C4DF-729883A5481F6351"
 			id="list_clip"
 			offset="16.00,44.00"
 			clipchildren="true"
 			tooltipslocalised="true"
-			uniqueguid="74BF7362-ADCD-457D-8EF9BDBFBCFC9987"
-			currentstate="C5FCEDDD-BA3E-F5D8-AEDCD6F792184282">
+			uniqueguid="E8476E9C-FEE5-C4DF-729883A5481F6351"
+			currentstate="A529DB0D-FF61-DA75-DD8B337CEF15C9E9">
 			<states>
 				<newstate
-					this="C5FCEDDD-BA3E-F5D8-AEDCD6F792184282"
+					this="A529DB0D-FF61-DA75-DD8B337CEF15C9E9"
 					name="NewState"
 					width="292"
 					height="241"
 					interactive="true"
-					uniqueguid="C5FCEDDD-BA3E-F5D8-AEDCD6F792184282"/>
+					uniqueguid="A529DB0D-FF61-DA75-DD8B337CEF15C9E9"/>
 			</states>
 		</list_clip>
 		<list_box
-			this="A1BE59F7-8D13-11CE-8E257418869A2614"
+			this="7A59D71E-5B7F-2F0A-0DD4BE8FEF6E75C6"
 			id="list_box"
 			docking="Top Left"
 			tooltipslocalised="true"
-			uniqueguid="A1BE59F7-8D13-11CE-8E257418869A2614"
-			currentstate="761E3E2A-247C-DF5D-2716E20E4D6108C2">
+			uniqueguid="7A59D71E-5B7F-2F0A-0DD4BE8FEF6E75C6"
+			currentstate="38076D29-7638-92EA-6E183D593E0DBF47">
 			<callbackwithcontextlist>
 				<callback_with_context callback_id="List"/>
 			</callbackwithcontextlist>
 			<componentimages>
 				<component_image
-					this="38980B03-CEE8-0CCF-95D87210C0EDE113"
-					uniqueguid="38980B03-CEE8-0CCF-95D87210C0EDE113"
+					this="95AFD9BA-422F-74A0-205BC6002A333C42"
+					uniqueguid="95AFD9BA-422F-74A0-205BC6002A333C42"
 					imagepath="ui/skins/default/list_box_bg.png"/>
 			</componentimages>
 			<states>
 				<newstate
-					this="761E3E2A-247C-DF5D-2716E20E4D6108C2"
+					this="38076D29-7638-92EA-6E183D593E0DBF47"
 					name="NewState"
 					width="292"
 					height="241"
 					interactive="true"
-					uniqueguid="761E3E2A-247C-DF5D-2716E20E4D6108C2">
+					uniqueguid="38076D29-7638-92EA-6E183D593E0DBF47">
 					<imagemetrics>
 						<image
-							this="BE308408-8307-C81E-3F041AF4EFDF51CD"
-							uniqueguid="BE308408-8307-C81E-3F041AF4EFDF51CD"
-							componentimage="38980B03-CEE8-0CCF-95D87210C0EDE113"
+							this="D26F57E8-A122-221A-0D6389DA7011BA0A"
+							uniqueguid="D26F57E8-A122-221A-0D6389DA7011BA0A"
+							componentimage="95AFD9BA-422F-74A0-205BC6002A333C42"
 							width="293"
 							height="241"
 							colour="#FFFFFF00"
@@ -4553,18 +4595,18 @@
 			</LayoutEngine>
 		</list_box>
 		<banners_list
-			this="4BE40FC1-26AD-3975-8BC37E86F9C7B57C"
+			this="0A100C8B-9353-9A40-210BCC3149C6B6AA"
 			id="banners_list"
 			offset="0.00,8.00"
 			priority="60"
 			tooltipslocalised="true"
-			uniqueguid="4BE40FC1-26AD-3975-8BC37E86F9C7B57C"
-			currentstate="D11108C9-5380-5441-4D351E34101F2750">
+			uniqueguid="0A100C8B-9353-9A40-210BCC3149C6B6AA"
+			currentstate="58D6175E-CEF3-11C0-6ECFB5CF1E11493B">
 			<callbackwithcontextlist>
 				<callback_with_context
 					callback_id="List"
 					context_object_id="CcoCampaignFaction"
-					context_function_id="AncillaryList.Filter(AncillaryRecordContext.CategoryContext.Category == &quot;general&quot; &amp;&amp; (AncillaryRecordContext.SubcategoryContext.Subcategory == &quot;banner&quot; || AncillaryRecordContext.SubcategoryContext.Subcategory == &quot;banner_rune&quot; || AncillaryRecordContext.SubcategoryContext.Subcategory == &quot;engineering_rune&quot;) &amp;&amp; AncillaryRecordContext.Transferrable == true &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique_fusable&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh2_dlc17_anc_group_rune&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap_upgraded&quot; &amp;&amp; AncillaryRecordContext.CanFactionUseAncillary(PlayersFaction.FactionRecordContext) &amp;&amp; AncillaryRecordContext.CanFactionUseAncillary(FactionContextFromKey(ScriptObjectContext(&quot;trade_magic_items_partner&quot;).StringValue).FactionRecordContext) &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc29_anc_standard_hef_shadow_banner&quot;)">
+					context_function_id="AncillaryList.Filter(AncillaryRecordContext.CategoryContext.Category == &quot;general&quot; &amp;&amp; (AncillaryRecordContext.SubcategoryContext.Subcategory == &quot;banner&quot; || AncillaryRecordContext.SubcategoryContext.Subcategory == &quot;banner_rune&quot; || AncillaryRecordContext.SubcategoryContext.Subcategory == &quot;engineering_rune&quot;) &amp;&amp; AncillaryRecordContext.Transferrable == true &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique_fusable&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap_upgraded&quot; &amp;&amp; (AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique&quot; || (ScriptObjectContext(&quot;trade_magic_items_allow_unique&quot;).StringValue == &quot;1&quot; &amp;&amp; (AncillaryRecordContext.IncludedAgentSubtypesList.Size == 0 || AncillaryRecordContext.IncludedAgentSubtypesList.Any(AutoGenerate == true)))) &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc10_dwf_anc_armour_starmetal_plate_caravan&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc10_dwf_anc_talisman_the_ankor_chain_caravan&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_talisman_stadsraad_key&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_talisman_sylvania_journal&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_averland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_hochland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_middenland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_nordland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_ostermark&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_ostland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_reikland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_solland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_stirland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_talabecland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_wissenland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_bones_of_the_maw&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_crown_of_skulls&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_eternal_servant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_everchanging_shield&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_everlasting_glacier&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_mirror_blade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_obedient_mutant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_orc_shaman&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_radiating_spike&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_ring_of_thorns&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_spiked_whip&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc25_anc_weapon_experimental_explosive_caravan&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc29_anc_nag_follower_nameless_mortarch&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_armour_pirate_armour&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_bejewelled_dagger&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_frost_wyrm_skull&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_frozen_pendant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_grant_of_land&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_gryphon_legion_lance&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_luminark_lens&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_mantle_of_damsel_elena&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_sky_titan_relic&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_spy_in_court&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_statue_of_zharr&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_von_carstein_blade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_warrant_of_trade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_1&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_1_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_2&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_2_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_3&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_3_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_4&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_4_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_follower_personal_sycophant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_follower_the_dark_princes_paramour&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_talisman_pirate_talisman&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_weapon_pirate_sword&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_weapon_slaaneshs_blade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh_main_anc_weapon_the_middenland_runefang&quot; &amp;&amp; AncillaryRecordContext.CanFactionUseAncillary(PlayersFaction.FactionRecordContext) &amp;&amp; AncillaryRecordContext.CanFactionUseAncillary(FactionContextFromKey(ScriptObjectContext(&quot;trade_magic_items_partner&quot;).StringValue).FactionRecordContext) &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc29_anc_standard_hef_shadow_banner&quot;)">
 					<child_m_user_properties>
 						<property
 							name="event1"
@@ -4587,12 +4629,12 @@
 			</callbackwithcontextlist>
 			<states>
 				<newstate
-					this="D11108C9-5380-5441-4D351E34101F2750"
+					this="58D6175E-CEF3-11C0-6ECFB5CF1E11493B"
 					name="NewState"
 					width="294"
 					height="58"
 					disabled="true"
-					uniqueguid="D11108C9-5380-5441-4D351E34101F2750"/>
+					uniqueguid="58D6175E-CEF3-11C0-6ECFB5CF1E11493B"/>
 			</states>
 			<LayoutEngine
 				type="List"
@@ -4605,14 +4647,14 @@
 			</LayoutEngine>
 		</banners_list>
 		<template_item_holder
-			this="3D0BBAAC-3708-0DC0-2A9BFE2359D76665"
+			this="FD807556-1140-469D-BFD6CEE21A0E355D"
 			id="template_item_holder"
 			offset="0.00,8.00"
 			priority="60"
 			tooltipslocalised="true"
-			uniqueguid="3D0BBAAC-3708-0DC0-2A9BFE2359D76665"
-			currentstate="49656A51-66AB-767B-01244DAA779924C3"
-			defaultstate="49656A51-66AB-767B-01244DAA779924C3"
+			uniqueguid="FD807556-1140-469D-BFD6CEE21A0E355D"
+			currentstate="0206ACE8-8FB0-49CF-DCDE8851D2F93747"
+			defaultstate="0206ACE8-8FB0-49CF-DCDE8851D2F93747"
 			comment="ContextCommandEvent needs to be on the parent for the visibility to be set properly, since it only gets triggered if the component is visible">
 			<callbackwithcontextlist>
 				<callback_with_context
@@ -4630,17 +4672,17 @@
 			</callbackwithcontextlist>
 			<states>
 				<active
-					this="0C754610-FC96-B243-6FC7B1B46AD33CB9"
+					this="72C28EA9-F4D5-5AC2-81DBC53DDCC5B468"
 					name="active"
 					width="294"
 					height="50"
-					uniqueguid="0C754610-FC96-B243-6FC7B1B46AD33CB9"/>
+					uniqueguid="72C28EA9-F4D5-5AC2-81DBC53DDCC5B468"/>
 				<inactive
-					this="49656A51-66AB-767B-01244DAA779924C3"
+					this="0206ACE8-8FB0-49CF-DCDE8851D2F93747"
 					name="inactive"
 					width="294"
 					height="50"
-					uniqueguid="49656A51-66AB-767B-01244DAA779924C3"/>
+					uniqueguid="0206ACE8-8FB0-49CF-DCDE8851D2F93747"/>
 			</states>
 			<LayoutEngine
 				type="HorizontalList"
@@ -4648,60 +4690,60 @@
 				vertical_alignment="Center"/>
 		</template_item_holder>
 		<checkbox_toggle
-			this="984CA017-05EE-CAA8-31EEEB1004385636"
+			this="7A15E99D-3CBC-1218-BEDB258D23A5DA85"
 			id="checkbox_toggle"
 			template_id="checkbox_toggle"
 			part_of_template="true"
 			uniqueguid_in_template="7F83FB2C-D99A-49C3-9E182FC5C1CDFF35"
-			uniqueguid="984CA017-05EE-CAA8-31EEEB1004385636"
+			uniqueguid="7A15E99D-3CBC-1218-BEDB258D23A5DA85"
 			dimensions="34.00,32.00"
 			priority="60"
 			sound_category="UI_GBL_TMP_CheckBox">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="B02ED34A-2806-5D1D-2674F963BF100B7E"/>
+					uniqueguid="A41A0881-CE9E-B2FF-DD154849EA44708B"/>
 				<state_uniqueguid
 					name="down"
-					uniqueguid="B09AD6E5-A6CE-84E6-733D5F3596E4C4B7"/>
+					uniqueguid="110F7046-CB72-BD6D-D72248C14323E740"/>
 				<state_uniqueguid
 					name="down_off"
-					uniqueguid="72BAC6A0-E4C1-D42A-1BBCF4B70993F2BB"/>
+					uniqueguid="2FFE2EBD-D848-EB6F-6357DEE787B1E6E2"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="16951E27-60E5-DB96-5CD44BE71BFC436B"/>
+					uniqueguid="802AAECD-2870-B659-0E982D0F13280A1E"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="4333181D-B8C1-0088-E101CEB6AD6948CF"/>
+					uniqueguid="EE6E91FB-D0ED-E27C-FDC6190968FAF075"/>
 				<state_uniqueguid
 					name="selected"
-					uniqueguid="5D78C62C-0EAF-AEFA-A7E75AB329C9242E"/>
+					uniqueguid="725D1EAB-3C6B-0097-CE6C1A97B234BA9A"/>
 				<state_uniqueguid
 					name="selected_down"
-					uniqueguid="2F2535F5-49C3-A0A9-0565FB1C582535B8"/>
+					uniqueguid="ECED194C-62B0-BECA-F08361D904A866B1"/>
 				<state_uniqueguid
 					name="selected_down_off"
-					uniqueguid="5AE7E783-3FC7-647F-FFC1C078DDB7CC5C"/>
+					uniqueguid="40DFB2A3-C75F-F59A-9C214BAFA26FD1E9"/>
 				<state_uniqueguid
 					name="selected_hover"
-					uniqueguid="F9705E59-994A-11E6-3D1583E5823858C7"/>
+					uniqueguid="88B423A5-9EF3-2DAB-F5E0F9CD0795D65E"/>
 				<state_uniqueguid
 					name="selected_inactive"
-					uniqueguid="3E80FDC6-1E83-9F99-62AEBCF4BFDD5325"/>
+					uniqueguid="EEBBFF56-D618-B197-D617BF6B373C4148"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/checkbox_active.png"
-					uniqueguid="973951E7-5FD6-A8C3-4CB7F46142E0CC3F"/>
+					uniqueguid="AA534D7A-7803-6AE8-0F31B721FCF0EC93"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/checkbox_hover.png"
-					uniqueguid="21F1C5D2-D981-2467-E6957DE21523B7DD"/>
+					uniqueguid="6D119373-B4FE-7416-6BE48D9345D8A659"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/checkbox_selected.png"
-					uniqueguid="E8267F2B-9A0C-F132-5F69BACBF160816B"/>
+					uniqueguid="44F71C94-57E6-6CE4-C00BFD6F900647B1"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/checkbox_selected_hover.png"
-					uniqueguid="61607521-1C6B-67BF-C389BF118F43C652"/>
+					uniqueguid="80AAE90F-08F1-7E55-92D64531D08A473F"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="Checkbox"/>
@@ -4747,39 +4789,39 @@
 			</override_images>
 		</checkbox_toggle>
 		<ancillary_entry
-			this="0953772E-368A-31FC-0078F02BCE8633D8"
+			this="CF624F91-A995-755D-006D6D29E3735148"
 			id="ancillary_entry"
 			template_id="ancillary_entry"
 			part_of_template="true"
 			uniqueguid_in_template="B1685FB7-F22D-4A4B-967AE3AC74EC98B4"
-			uniqueguid="0953772E-368A-31FC-0078F02BCE8633D8"
+			uniqueguid="CF624F91-A995-755D-006D6D29E3735148"
 			dimensions="260.00,50.00"
 			priority="60"
 			sound_category="UI_CAM_CLICK_Character_Details_Ancillaries">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="35CE7640-FC75-4BA8-F446306C34FDD752"/>
+					uniqueguid="32626D4D-EBFD-6BBA-3D3DAA43B193BAF9"/>
 				<state_uniqueguid
 					name="dragged"
-					uniqueguid="5428D941-AE96-CFB2-0B6941F204FBBFC0"/>
+					uniqueguid="E34CC1C8-05EC-8433-846A919F040C713A"/>
 				<state_uniqueguid
 					name="glow"
-					uniqueguid="D7DC8998-04C4-EF21-CB818A645D648130"/>
+					uniqueguid="DBD983C5-0F13-9C3B-F6DC218C9A68A11E"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="A9E4B57E-D593-93E7-AB48CB4F47981E64"/>
+					uniqueguid="F743CEC6-ADC6-44A2-D34F05A0EFCA2171"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="CF344793-4866-6615-F5D8523F10C8A829"/>
+					uniqueguid="0A3CBED0-C07B-2FB6-659C884005D26878"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/selectable_non_button_tile_bg.png"
-					uniqueguid="5920E0FB-D3B3-90AA-C70B9CA9C51A245A"/>
+					uniqueguid="B3230D7F-ED46-402B-ED9EDB01363E7675"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/selectable_non_button_frame_normal.png"
-					uniqueguid="197D80BB-1F53-7445-D7B5B7AB8CA80C4F"/>
+					uniqueguid="3B6FAB99-BB11-95B0-25A8D3B8AF97F1B8"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -4866,18 +4908,18 @@
 			</override_images>
 		</ancillary_entry>
 		<dy_label
-			this="D59533A3-B1E6-26D7-BFE1CD8D86FF4A98"
+			this="68D5805B-C8B5-980F-5C5A174BAF223318"
 			id="dy_label"
 			part_of_template="true"
 			uniqueguid_in_template="0D10A754-06C5-44C2-AFF4862B40BA011C"
-			uniqueguid="D59533A3-B1E6-26D7-BFE1CD8D86FF4A98"
+			uniqueguid="68D5805B-C8B5-980F-5C5A174BAF223318"
 			dimensions="260.00,25.00"
 			dock_point="Top Left"
 			priority="60">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="NewState"
-					uniqueguid="4520D5CB-6F0A-DA89-4C4D2B4227D1D618"/>
+					uniqueguid="69C27273-E1B1-F1F2-104DF01429871885"/>
 			</state_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -4899,21 +4941,21 @@
 			</localised_texts>
 		</dy_label>
 		<dy_name
-			this="435553B8-DB51-E1A0-7589F2BD5E3E97BC"
+			this="4A3F6E57-6535-A466-C975C5CECB4073E7"
 			id="dy_name"
 			part_of_template="true"
 			uniqueguid_in_template="50B040AF-A791-4992-B3CD5911BD9FE5DE"
-			uniqueguid="435553B8-DB51-E1A0-7589F2BD5E3E97BC"
+			uniqueguid="4A3F6E57-6535-A466-C975C5CECB4073E7"
 			dimensions="231.00,30.00"
 			dock_point="Bottom Left"
 			priority="60">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="5D58EAFC-DE9F-D0D9-F6D90587AE3E4286"/>
+					uniqueguid="9952FF70-6731-696C-A708A5B0AA9B5527"/>
 				<state_uniqueguid
 					name="round"
-					uniqueguid="4B605D09-92B0-3BBE-BB769D0CDF2EA280"/>
+					uniqueguid="FE8BAC34-7385-6AF0-D503381849E46FD3"/>
 			</state_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -4940,11 +4982,11 @@
 			</localised_texts>
 		</dy_name>
 		<magic_effect
-			this="8AA53972-F923-D474-E3DE5621F1548938"
+			this="64BDC3DB-6E67-8324-346BE403D3052B29"
 			id="magic_effect"
 			part_of_template="true"
 			uniqueguid_in_template="1F7BCAF9-6C1A-4276-924DF84BBFCF3676"
-			uniqueguid="8AA53972-F923-D474-E3DE5621F1548938"
+			uniqueguid="64BDC3DB-6E67-8324-346BE403D3052B29"
 			dimensions="124.00,124.00"
 			dock_point="Center"
 			offset="-102.00,0.00"
@@ -4952,7 +4994,7 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="9552E889-53D2-5591-B3100D547FFC85B3"/>
+					uniqueguid="56FAE1C5-1509-E861-6C4C5347429736F9"/>
 			</state_uniqueguids>
 			<localised_texts>
 				<localised_text/>
@@ -4965,11 +5007,11 @@
 			</override_images>
 		</magic_effect>
 		<equipment_items_frame
-			this="9CA212FE-6BE5-B38B-8BF303289C65D15B"
+			this="3043DD8F-F9E5-F505-6D9FCE182F6BA172"
 			id="equipment_items_frame"
 			part_of_template="true"
 			uniqueguid_in_template="FD2ED649-11A0-4EBC-9BF4A42665E1885B"
-			uniqueguid="9CA212FE-6BE5-B38B-8BF303289C65D15B"
+			uniqueguid="3043DD8F-F9E5-F505-6D9FCE182F6BA172"
 			dimensions="77.00,79.00"
 			dock_point="Center Left"
 			offset="-10.00,0.00"
@@ -4977,48 +5019,48 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="common"
-					uniqueguid="5C63F8E0-4A51-ED72-11B7A645DF561F5D"/>
+					uniqueguid="D13E9582-1DDC-7206-5E90F404F1A751D7"/>
 				<state_uniqueguid
 					name="crafted"
-					uniqueguid="A5B65BD6-1DB5-AFDE-767C2E8CDC15C425"/>
+					uniqueguid="07CB59A3-62E1-B2F5-624801B7114115C9"/>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="EBC2B574-C1D2-2B8F-C2D335DFF7F308F4"/>
+					uniqueguid="2708BF2B-5F98-E0F8-254146F4E6C0DB2F"/>
 				<state_uniqueguid
 					name="legendary"
-					uniqueguid="9CA900F8-A937-9C7A-F03643EEE5D52026"/>
+					uniqueguid="A4F6DA77-8138-F7B6-361CDC82066D33EA"/>
 				<state_uniqueguid
 					name="rare"
-					uniqueguid="4A34C7FE-7D82-A0B8-AC69D44149CFAB48"/>
+					uniqueguid="70FA9F97-5BD8-78E3-480772C38A6C2A27"/>
 				<state_uniqueguid
 					name="round"
-					uniqueguid="C4F332A8-6D38-5D6D-15848CF6F054B327"/>
+					uniqueguid="BF39CB56-38DC-8E6A-173A8E7676CF757E"/>
 				<state_uniqueguid
 					name="uncommon"
-					uniqueguid="89197851-FB7C-0677-78EBF3B3A84DA0F3"/>
+					uniqueguid="581761A0-FA13-4225-9531123DD1B83B2D"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame.png"
-					uniqueguid="46537767-F525-0AFC-1EB341BF58E2DC9C"/>
+					uniqueguid="ED8AAE03-854C-FEC1-0EDA2181A52958C7"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/item_frame.png"
-					uniqueguid="51CF384F-30D7-60AD-DAC05C1880BE576B"/>
+					uniqueguid="BF75636B-B487-91E5-022B3B42DDEBC670"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame_common.png"
-					uniqueguid="7F29B8EC-4047-BDE2-7BD20C5CCF6789A3"/>
+					uniqueguid="FADA84FD-F1FC-114F-59D1D295DA915ABD"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame_uncommon.png"
-					uniqueguid="25BEB0A1-FBAD-0950-36734DEBF4423955"/>
+					uniqueguid="04036CB6-D030-6E34-6F4B3791C84D9493"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame_legendary.png"
-					uniqueguid="A62A0898-AE9A-8121-5883D9EF8E06A933"/>
+					uniqueguid="B1994B8C-DD57-4382-CBDB4E2A20779191"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame_rare.png"
-					uniqueguid="0A89102C-A7FD-F0C8-55ADEBF01C9F8D29"/>
+					uniqueguid="CD0A5088-3336-683D-602106F4AF771A33"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame_crafted.png"
-					uniqueguid="CBFEC487-8CC2-CF6D-0F26114E430A69C1"/>
+					uniqueguid="E5F412C2-4525-0B47-0FAA739514E463A7"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -5067,26 +5109,26 @@
 			</override_images>
 		</equipment_items_frame>
 		<dy_icon
-			this="6F571D28-861D-05BB-F9BBA0808939A669"
+			this="7223776B-CEA2-2567-9DC6D915794EC00C"
 			id="dy_icon"
 			part_of_template="true"
 			uniqueguid_in_template="680B51A2-F0F9-455E-A61F00998C6F16C3"
-			uniqueguid="6F571D28-861D-05BB-F9BBA0808939A669"
+			uniqueguid="7223776B-CEA2-2567-9DC6D915794EC00C"
 			dimensions="77.00,79.00"
 			dock_point="Center"
 			priority="60">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="52CCD1B3-9E60-8BD5-F693A551295BBDDB"/>
+					uniqueguid="AB1FD0E8-FEAE-3717-1CF730AEFCD79319"/>
 				<state_uniqueguid
 					name="round"
-					uniqueguid="DAA4B7BF-36F4-3F34-B29302FA49259A2C"/>
+					uniqueguid="60AB3DEC-BC88-E1E5-B519016FBC2339BF"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_weapon.png"
-					uniqueguid="0DCACC2D-174D-AAFD-EF9ACA04367DEBF7"/>
+					uniqueguid="08BD404A-BED8-2483-729D01361F06049D"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -5112,11 +5154,11 @@
 			</override_images>
 		</dy_icon>
 		<cooldown
-			this="EBB32BBC-5E13-8367-14D79D07DFA75204"
+			this="B79C67D9-816D-CD64-93875F6AF69F0937"
 			id="cooldown"
 			part_of_template="true"
 			uniqueguid_in_template="68B5EBEC-CF4F-4D83-A41F7993F56FE5D8"
-			uniqueguid="EBB32BBC-5E13-8367-14D79D07DFA75204"
+			uniqueguid="B79C67D9-816D-CD64-93875F6AF69F0937"
 			dimensions="59.00,34.00"
 			dock_point="Top Right"
 			is_visible="false"
@@ -5125,12 +5167,12 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="NewState"
-					uniqueguid="24885484-59F6-F04E-57A3615F60188FED"/>
+					uniqueguid="D4BE915F-C206-D5EF-D299E8A1E1A25FEF"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/turns_banner.png"
-					uniqueguid="1E15E892-CAED-C3ED-8C1D6AA5281411EE"/>
+					uniqueguid="7F6038F1-9226-D875-02D2BEF9DA0CBFF8"/>
 			</component_image_uniqueguids>
 			<localised_texts>
 				<localised_text/>
@@ -5144,26 +5186,26 @@
 			</override_images>
 		</cooldown>
 		<assigned_char_portrait
-			this="A32C9018-30C2-4770-B90B8D5689004134"
+			this="F3E035FC-967A-ADEC-00CD39BD422A886B"
 			id="assigned_char_portrait"
 			part_of_template="true"
 			uniqueguid_in_template="5640EEEB-7968-4822-8A44066CC35CF66F"
-			uniqueguid="A32C9018-30C2-4770-B90B8D5689004134"
+			uniqueguid="F3E035FC-967A-ADEC-00CD39BD422A886B"
 			dimensions="23.00,50.00"
 			dock_point="Center Right"
 			priority="60">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="6EBB531A-5EC9-1826-603FE53C76204990"/>
+					uniqueguid="C26577F6-84EC-32E5-92FD8B614D7CD21E"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/unit_card_ph.png"
-					uniqueguid="2EC0D275-EDF0-7448-A94FA84BAC5EF77E"/>
+					uniqueguid="2C735B8E-A302-27A3-3602D1B3C7017EE6"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/unit_card_build_frame.png"
-					uniqueguid="16739010-42DE-A20C-1020D6D3CC6C3AE1"/>
+					uniqueguid="6085E3C4-F62D-5D0D-C5C5F3D765F82860"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -5211,11 +5253,11 @@
 			</override_images>
 		</assigned_char_portrait>
 		<forces_icon
-			this="CCF6F6F8-432B-09B8-CF8D8CB52FD1442F"
+			this="0E45E9FC-E40C-EFD9-2F9DB5944A24D65F"
 			id="forces_icon"
 			part_of_template="true"
 			uniqueguid_in_template="8E441238-928A-4D0D-91BCA0F15AB4CB16"
-			uniqueguid="CCF6F6F8-432B-09B8-CF8D8CB52FD1442F"
+			uniqueguid="0E45E9FC-E40C-EFD9-2F9DB5944A24D65F"
 			dimensions="18.00,18.00"
 			dock_point="Bottom Left"
 			offset="-2.00,1.00"
@@ -5223,12 +5265,12 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="army"
-					uniqueguid="4A47BBD4-4266-E621-D97D76D1F968106D"/>
+					uniqueguid="055E5976-D821-35EC-69D2A1FC91A38FAD"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/icon_army.png"
-					uniqueguid="C51CA855-2EB5-8F9C-BFF5FB3EF6C27310"/>
+					uniqueguid="6FF75E17-99FF-7DAA-FFA1B7C5551CFFCE"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -5265,11 +5307,11 @@
 			</override_images>
 		</forces_icon>
 		<dy_set_icon
-			this="A862B425-D3EC-CBE7-FD08C803D498A741"
+			this="56ECCD95-6EE9-20CE-75995BBED7CD5EB0"
 			id="dy_set_icon"
 			part_of_template="true"
 			uniqueguid_in_template="F7839F1E-96E8-4D70-82BF442C000DC388"
-			uniqueguid="A862B425-D3EC-CBE7-FD08C803D498A741"
+			uniqueguid="56ECCD95-6EE9-20CE-75995BBED7CD5EB0"
 			dimensions="24.00,24.00"
 			dock_point="Bottom Left"
 			tooltips_localised="false"
@@ -5277,12 +5319,12 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="606064D4-F615-252E-A3FA0F39C8FEC421"/>
+					uniqueguid="56D8F89A-D48C-E32D-B030AFC14350429D"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/icon_item_set.png"
-					uniqueguid="9208A7F4-4B2C-572E-2D364CC40145A9FB"/>
+					uniqueguid="DAF8B961-DD6C-02F5-A760DC1B40278B64"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -5326,12 +5368,12 @@
 			</override_images>
 		</dy_set_icon>
 		<vslider
-			this="34C25A8E-932D-BE52-6E12A6038E208BAC"
+			this="E302545B-A54E-0239-6043504F60E4DFF9"
 			id="vslider"
 			template_id="parchment_slider_vertical"
 			part_of_template="true"
 			uniqueguid_in_template="6C253EE7-62DB-42FC-967ED9468F399339"
-			uniqueguid="34C25A8E-932D-BE52-6E12A6038E208BAC"
+			uniqueguid="E302545B-A54E-0239-6043504F60E4DFF9"
 			dimensions="20.00,121.00"
 			dock_point="Center Right"
 			offset="-17.00,22.00"
@@ -5339,15 +5381,15 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="2DCED9DB-A82C-8E87-AA060F7F89855CEC"/>
+					uniqueguid="4A244469-DD13-1C11-E4CECD07D2C6BD14"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="2D44B1C3-E3DD-C2A0-BC8172B832B0C4C5"/>
+					uniqueguid="87C6DBD9-19EF-FAF6-F258DF7A36585B99"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_mid.png"
-					uniqueguid="03D97541-7942-5BD2-A8B7BB57A147B6E1"/>
+					uniqueguid="7E3F0B58-67FB-6C87-003FB53D7B5D5AE1"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="VSlider"/>
@@ -5389,11 +5431,11 @@
 			</override_images>
 		</vslider>
 		<frame_top
-			this="3F7D8585-4AB5-6AA1-BFFC9F3D4144E13B"
+			this="71AEAC71-A8CF-0E2F-12F90BA785FB4D0D"
 			id="frame_top"
 			part_of_template="true"
 			uniqueguid_in_template="7CE59DB6-48EA-4C97-9ED6752EE53823C3"
-			uniqueguid="3F7D8585-4AB5-6AA1-BFFC9F3D4144E13B"
+			uniqueguid="71AEAC71-A8CF-0E2F-12F90BA785FB4D0D"
 			dimensions="20.00,24.00"
 			dock_point="Top Center"
 			offset="1.00,-24.00"
@@ -5401,12 +5443,12 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="NewState"
-					uniqueguid="35B6C041-AC39-773A-D79A68EAB9234C79"/>
+					uniqueguid="DEAEAD2F-BE71-C09F-300A5CB4ED07AE39"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_top.png"
-					uniqueguid="3B5066AC-5FF6-922A-433CD3EEF0F6AFF6"/>
+					uniqueguid="70888AEB-70C3-A3C7-40BCE11AAFAA42E3"/>
 			</component_image_uniqueguids>
 			<user_properties>
 				<property
@@ -5427,11 +5469,11 @@
 			</override_images>
 		</frame_top>
 		<frame_bottom
-			this="0AAB4F9F-31D9-010D-14BEEA58AA1D3A9A"
+			this="09852F5F-62EC-891C-C30D975A547EA623"
 			id="frame_bottom"
 			part_of_template="true"
 			uniqueguid_in_template="7C0BF9D5-3175-4CEA-AAA912149CDA2D7D"
-			uniqueguid="0AAB4F9F-31D9-010D-14BEEA58AA1D3A9A"
+			uniqueguid="09852F5F-62EC-891C-C30D975A547EA623"
 			dimensions="19.00,24.00"
 			dock_point="Bottom Center"
 			offset="0.00,24.00"
@@ -5439,12 +5481,12 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="NewState"
-					uniqueguid="630E4937-00DF-0B3C-90A53289B2B5C77E"/>
+					uniqueguid="F6179B00-AA62-CD8C-439DCB7126A3A4CB"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_bottom.png"
-					uniqueguid="376310CF-3C3D-2A1B-42A472546217FACF"/>
+					uniqueguid="8905BD9C-2BBE-1F48-4BDE1E6D3604D51A"/>
 			</component_image_uniqueguids>
 			<user_properties>
 				<property
@@ -5465,11 +5507,11 @@
 			</override_images>
 		</frame_bottom>
 		<handle
-			this="A5FA66EF-4349-BD2F-835C4B7F03393DAD"
+			this="C489B65C-4940-0154-7C908D8693879207"
 			id="handle"
 			part_of_template="true"
 			uniqueguid_in_template="6B2825FF-80AB-4E6D-9AAD032FDA71D153"
-			uniqueguid="A5FA66EF-4349-BD2F-835C4B7F03393DAD"
+			uniqueguid="C489B65C-4940-0154-7C908D8693879207"
 			dimensions="18.00,39.00"
 			offset="2.00,0.00"
 			priority="60"
@@ -5477,24 +5519,24 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="3E1D52C9-A586-BA05-8F1BD5366F605C6D"/>
+					uniqueguid="01EEEAD8-0342-7373-04D4526D7F7759F9"/>
 				<state_uniqueguid
 					name="down_off"
-					uniqueguid="394EF98D-F227-02DA-7F58D4A9057BECD8"/>
+					uniqueguid="97762559-4590-4B7B-BA96F80E0D6E6322"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="9885FC33-F1AE-ED3E-DC47E350CBCD2283"/>
+					uniqueguid="5E3EF293-5B10-454A-0E0441A79B7FFBAB"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="8C47A51C-BA5B-ED35-73F99760F1EFAB9B"/>
+					uniqueguid="6EE9BB24-B16A-EB11-B40241872F9AC4ED"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_handle.png"
-					uniqueguid="0C284875-AD2F-1F6B-AEBAB9E96392B332"/>
+					uniqueguid="CB55A4DD-C8BD-914F-38D92141E78C3869"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_handle_underlay.png"
-					uniqueguid="4C2AC3C1-B203-232A-B71C6C251BA481D9"/>
+					uniqueguid="784A72D5-6FF3-D4B6-892EE739D0AFC805"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="VSliderHandle"/>
@@ -5525,11 +5567,11 @@
 			</override_images>
 		</handle>
 		<top
-			this="933E6C47-05A1-1144-45A78C4FB5AB7B23"
+			this="92281BCE-7401-0832-E052E96CF2AF8898"
 			id="top"
 			part_of_template="true"
 			uniqueguid_in_template="BEE2A27D-90CE-46BB-A4B29AD04E9B9ED0"
-			uniqueguid="933E6C47-05A1-1144-45A78C4FB5AB7B23"
+			uniqueguid="92281BCE-7401-0832-E052E96CF2AF8898"
 			dimensions="15.00,22.00"
 			dock_point="Top Center"
 			offset="1.00,-23.00"
@@ -5538,30 +5580,30 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="C6A5DA0F-BC00-0721-9A2E38B91CCBA04F"/>
+					uniqueguid="DB60E84D-3424-AC77-7E67DE3CE3A21284"/>
 				<state_uniqueguid
 					name="down"
-					uniqueguid="89416F28-AC6A-BEB6-4E81008573C7617F"/>
+					uniqueguid="ED54AD4D-32CF-AEB1-9251418A9AF9179C"/>
 				<state_uniqueguid
 					name="down_off"
-					uniqueguid="B78D5CAD-3125-7254-2D381F585F1C904C"/>
+					uniqueguid="57001C12-976A-7A11-4E4F8ED3D35ADB73"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="3CE36CE2-A419-20DC-25C050B76BE9C3AC"/>
+					uniqueguid="AD64CCA2-0F54-1692-B9571CD50688CB25"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="1451BD6A-C7B9-0035-E41196125C1E9D9B"/>
+					uniqueguid="0373A5FA-A439-3FBF-82AA0D231D1D3F71"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_top_active.png"
-					uniqueguid="0AEC9B0D-A99D-D60E-AFE81218B16836D2"/>
+					uniqueguid="8609B9BD-AD16-8B57-2211AEFA99BBD20F"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_top_pressed.png"
-					uniqueguid="A9F58238-2482-6EFF-FA5CC92ED9C4681D"/>
+					uniqueguid="048656FA-0756-D3FD-6F4FA059D085F85D"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_top_hover.png"
-					uniqueguid="22C8EAF1-E363-1F78-6500A28132154BFD"/>
+					uniqueguid="514D08A5-16F4-4024-ABBA6ECCA370B0D2"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="SliderDecrementButton"/>
@@ -5602,11 +5644,11 @@
 			</override_images>
 		</top>
 		<bottom
-			this="27054B3C-09EF-9FA3-585A2CFE3F55020B"
+			this="6338C185-AC37-AC97-00B40BFA07E30CB5"
 			id="bottom"
 			part_of_template="true"
 			uniqueguid_in_template="14EE31B8-28AF-4A50-93B1E0AF78E85719"
-			uniqueguid="27054B3C-09EF-9FA3-585A2CFE3F55020B"
+			uniqueguid="6338C185-AC37-AC97-00B40BFA07E30CB5"
 			dimensions="15.00,22.00"
 			dock_point="Bottom Center"
 			offset="1.00,21.00"
@@ -5615,30 +5657,30 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="8C786FBA-6399-0984-51BFE37CD3294C9C"/>
+					uniqueguid="F7C87AC6-A889-8382-9ED1C27CAAFFAA69"/>
 				<state_uniqueguid
 					name="down"
-					uniqueguid="FDFAEA9F-7479-61C7-2CB6492B0A10905B"/>
+					uniqueguid="7830C7EB-3AFB-648E-B726C50CF958FEF9"/>
 				<state_uniqueguid
 					name="down_off"
-					uniqueguid="BC4DE9BD-03A1-A325-C3213273EE75F6CE"/>
+					uniqueguid="D433806E-7D49-850D-A81F254FD9BFE4F8"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="E19EDFAA-2148-F37B-009082CA2AE6B548"/>
+					uniqueguid="AE40432F-4FA4-1326-E33EB3D2B937FC59"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="B366581E-FCF6-3D86-E0B692B4C2AD3058"/>
+					uniqueguid="534ED69B-5124-2AA6-3F0AA653EFD5F529"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_bottom_active.png"
-					uniqueguid="7722B336-B198-E941-14011B7EECB530C6"/>
+					uniqueguid="08AA5F77-DAF5-7629-129EE831DB0502CF"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_bottom_pressed.png"
-					uniqueguid="2431F58E-DBE3-D5D9-C89076EC08B210F3"/>
+					uniqueguid="2F32902A-3963-E470-A0D9CFD331511FE2"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_bottom_hover.png"
-					uniqueguid="8A1700F9-80AC-46E5-AD61E59F2BEA0A96"/>
+					uniqueguid="45161B5F-87D7-9E5E-6AC7FC2125B2FEF5"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="SliderIncrementButton"/>
@@ -5679,72 +5721,72 @@
 			</override_images>
 		</bottom>
 		<view_followers
-			this="6D916C14-70B5-AE7A-45D9F06F79B41DC6"
+			this="ABE3B3C0-999D-1650-56E6C5988809993D"
 			id="view_followers"
 			docking="Top Left"
 			tooltipslocalised="true"
-			uniqueguid="6D916C14-70B5-AE7A-45D9F06F79B41DC6"
-			currentstate="257646DD-0E76-B331-8C406B88902F9661">
+			uniqueguid="ABE3B3C0-999D-1650-56E6C5988809993D"
+			currentstate="BCAF206B-EF62-1165-236CEDEBC9D08963">
 			<callbackwithcontextlist>
 				<callback_with_context callback_id="Listview"/>
 			</callbackwithcontextlist>
 			<states>
 				<newstate
-					this="257646DD-0E76-B331-8C406B88902F9661"
+					this="BCAF206B-EF62-1165-236CEDEBC9D08963"
 					name="NewState"
 					width="350"
 					height="290"
 					interactive="true"
-					uniqueguid="257646DD-0E76-B331-8C406B88902F9661"/>
+					uniqueguid="BCAF206B-EF62-1165-236CEDEBC9D08963"/>
 			</states>
 		</view_followers>
 		<list_clip
-			this="18617F5C-0E5B-715C-0E0FA2E6ED89F3BC"
+			this="34152314-0D4C-6634-16B79E952D883D0A"
 			id="list_clip"
 			offset="16.00,44.00"
 			clipchildren="true"
 			tooltipslocalised="true"
-			uniqueguid="18617F5C-0E5B-715C-0E0FA2E6ED89F3BC"
-			currentstate="11C9BF71-3C19-8F7E-A5722895B80A1985">
+			uniqueguid="34152314-0D4C-6634-16B79E952D883D0A"
+			currentstate="99A050CC-9BE4-2865-0BDBD170B940FE9F">
 			<states>
 				<newstate
-					this="11C9BF71-3C19-8F7E-A5722895B80A1985"
+					this="99A050CC-9BE4-2865-0BDBD170B940FE9F"
 					name="NewState"
 					width="292"
 					height="241"
 					interactive="true"
-					uniqueguid="11C9BF71-3C19-8F7E-A5722895B80A1985"/>
+					uniqueguid="99A050CC-9BE4-2865-0BDBD170B940FE9F"/>
 			</states>
 		</list_clip>
 		<list_box
-			this="352AE2AA-D1AB-9DF7-367EBC1CC58C3595"
+			this="5B4A4EC0-F309-9728-0F7D9E2F3EC4083A"
 			id="list_box"
 			docking="Top Left"
 			tooltipslocalised="true"
-			uniqueguid="352AE2AA-D1AB-9DF7-367EBC1CC58C3595"
-			currentstate="95989BC2-18AF-47EF-2747D4F0EAD457AF">
+			uniqueguid="5B4A4EC0-F309-9728-0F7D9E2F3EC4083A"
+			currentstate="EA0095FD-4D43-4254-362E5E45E1B2BD20">
 			<callbackwithcontextlist>
 				<callback_with_context callback_id="List"/>
 			</callbackwithcontextlist>
 			<componentimages>
 				<component_image
-					this="B5045F6F-1A63-3D46-0618E8B457DE8127"
-					uniqueguid="B5045F6F-1A63-3D46-0618E8B457DE8127"
+					this="CB57F272-AC0F-31C6-F8AADD106CAB0926"
+					uniqueguid="CB57F272-AC0F-31C6-F8AADD106CAB0926"
 					imagepath="ui/skins/default/list_box_bg.png"/>
 			</componentimages>
 			<states>
 				<newstate
-					this="95989BC2-18AF-47EF-2747D4F0EAD457AF"
+					this="EA0095FD-4D43-4254-362E5E45E1B2BD20"
 					name="NewState"
 					width="292"
 					height="241"
 					interactive="true"
-					uniqueguid="95989BC2-18AF-47EF-2747D4F0EAD457AF">
+					uniqueguid="EA0095FD-4D43-4254-362E5E45E1B2BD20">
 					<imagemetrics>
 						<image
-							this="1C09530A-5EC7-DF2A-7B043F025272DE5B"
-							uniqueguid="1C09530A-5EC7-DF2A-7B043F025272DE5B"
-							componentimage="B5045F6F-1A63-3D46-0618E8B457DE8127"
+							this="1CC29409-4902-F31C-BBB05ED1CA439C17"
+							uniqueguid="1CC29409-4902-F31C-BBB05ED1CA439C17"
+							componentimage="CB57F272-AC0F-31C6-F8AADD106CAB0926"
 							width="293"
 							height="241"
 							colour="#FFFFFF00"
@@ -5760,18 +5802,18 @@
 			</LayoutEngine>
 		</list_box>
 		<followers_list
-			this="6E8CA254-46B2-A14C-2E4EB599B0B01CA5"
+			this="DF886316-1BF9-F881-1798F173F80E6717"
 			id="followers_list"
 			offset="0.00,8.00"
 			priority="60"
 			tooltipslocalised="true"
-			uniqueguid="6E8CA254-46B2-A14C-2E4EB599B0B01CA5"
-			currentstate="23C9B191-7991-6EA8-2E02283A37E26624">
+			uniqueguid="DF886316-1BF9-F881-1798F173F80E6717"
+			currentstate="A5B1B7D4-5E95-82BE-902E45DEC1BC528B">
 			<callbackwithcontextlist>
 				<callback_with_context
 					callback_id="List"
 					context_object_id="CcoCampaignFaction"
-					context_function_id="AncillaryList.Filter(AncillaryRecordContext.CategoryContext.Category == &quot;general&quot; &amp;&amp; AncillaryRecordContext.SubcategoryContext.Subcategory == &quot;follower&quot; &amp;&amp; AncillaryRecordContext.Transferrable == true &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique_fusable&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh2_dlc17_anc_group_rune&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap_upgraded&quot; &amp;&amp; AncillaryRecordContext.CanFactionUseAncillary(PlayersFaction.FactionRecordContext) &amp;&amp; AncillaryRecordContext.CanFactionUseAncillary(FactionContextFromKey(ScriptObjectContext(&quot;trade_magic_items_partner&quot;).StringValue).FactionRecordContext) &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc17_bst_anc_follower_battle_scarred_ungor_raider&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_main_anc_follower_lzd_librarian&quot;)">
+					context_function_id="AncillaryList.Filter(AncillaryRecordContext.CategoryContext.Category == &quot;general&quot; &amp;&amp; AncillaryRecordContext.SubcategoryContext.Subcategory == &quot;follower&quot; &amp;&amp; AncillaryRecordContext.Transferrable == true &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique_fusable&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap&quot; &amp;&amp; AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_scrap_upgraded&quot; &amp;&amp; (AncillaryRecordContext.UniquenessRecordContext.Key != &quot;wh_main_anc_group_unique&quot; || (ScriptObjectContext(&quot;trade_magic_items_allow_unique&quot;).StringValue == &quot;1&quot; &amp;&amp; (AncillaryRecordContext.IncludedAgentSubtypesList.Size == 0 || AncillaryRecordContext.IncludedAgentSubtypesList.Any(AutoGenerate == true)))) &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc10_dwf_anc_armour_starmetal_plate_caravan&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc10_dwf_anc_talisman_the_ankor_chain_caravan&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_talisman_stadsraad_key&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_talisman_sylvania_journal&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_averland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_hochland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_middenland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_nordland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_ostermark&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_ostland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_reikland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_solland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_stirland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_talabecland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc13_anc_weapon_runefang_wissenland&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_bones_of_the_maw&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_crown_of_skulls&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_eternal_servant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_everchanging_shield&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_everlasting_glacier&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_mirror_blade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_obedient_mutant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_orc_shaman&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_radiating_spike&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_ring_of_thorns&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc23_anc_convoy_spiked_whip&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc25_anc_weapon_experimental_explosive_caravan&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_dlc29_anc_nag_follower_nameless_mortarch&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_armour_pirate_armour&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_bejewelled_dagger&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_frost_wyrm_skull&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_frozen_pendant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_grant_of_land&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_gryphon_legion_lance&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_luminark_lens&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_mantle_of_damsel_elena&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_sky_titan_relic&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_spy_in_court&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_statue_of_zharr&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_von_carstein_blade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_caravan_warrant_of_trade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_1&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_1_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_2&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_2_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_3&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_3_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_4&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_4_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_enchanted_item_book_of_khorne_k&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_follower_personal_sycophant&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_follower_the_dark_princes_paramour&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_talisman_pirate_talisman&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_weapon_pirate_sword&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh3_main_anc_weapon_slaaneshs_blade&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh_main_anc_weapon_the_middenland_runefang&quot; &amp;&amp; AncillaryRecordContext.CanFactionUseAncillary(PlayersFaction.FactionRecordContext) &amp;&amp; AncillaryRecordContext.CanFactionUseAncillary(FactionContextFromKey(ScriptObjectContext(&quot;trade_magic_items_partner&quot;).StringValue).FactionRecordContext) &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_dlc17_bst_anc_follower_battle_scarred_ungor_raider&quot; &amp;&amp; AncillaryRecordContext.Key != &quot;wh2_main_anc_follower_lzd_librarian&quot;)">
 					<child_m_user_properties>
 						<property
 							name="event1"
@@ -5794,12 +5836,12 @@
 			</callbackwithcontextlist>
 			<states>
 				<newstate
-					this="23C9B191-7991-6EA8-2E02283A37E26624"
+					this="A5B1B7D4-5E95-82BE-902E45DEC1BC528B"
 					name="NewState"
 					width="294"
 					height="58"
 					disabled="true"
-					uniqueguid="23C9B191-7991-6EA8-2E02283A37E26624"/>
+					uniqueguid="A5B1B7D4-5E95-82BE-902E45DEC1BC528B"/>
 			</states>
 			<LayoutEngine
 				type="List"
@@ -5812,14 +5854,14 @@
 			</LayoutEngine>
 		</followers_list>
 		<template_item_holder
-			this="0A9F6ADA-652D-71BD-C46A8E6BDBC00EDE"
+			this="B3471215-6B74-0500-FEDBA85CE404A65C"
 			id="template_item_holder"
 			offset="0.00,8.00"
 			priority="60"
 			tooltipslocalised="true"
-			uniqueguid="0A9F6ADA-652D-71BD-C46A8E6BDBC00EDE"
-			currentstate="CC8FC88F-D19E-DDB1-A5987B4BF39BC934"
-			defaultstate="CC8FC88F-D19E-DDB1-A5987B4BF39BC934"
+			uniqueguid="B3471215-6B74-0500-FEDBA85CE404A65C"
+			currentstate="932B8F9D-AEA8-5E56-4251292667D6C544"
+			defaultstate="932B8F9D-AEA8-5E56-4251292667D6C544"
 			comment="ContextCommandEvent needs to be on the parent for the visibility to be set properly, since it only gets triggered if the component is visible">
 			<callbackwithcontextlist>
 				<callback_with_context
@@ -5837,17 +5879,17 @@
 			</callbackwithcontextlist>
 			<states>
 				<active
-					this="267B1CCB-C019-6251-9FEF86C2B4A4B20E"
+					this="B7CC2DAD-728C-74A7-60306A7948548EEF"
 					name="active"
 					width="294"
 					height="50"
-					uniqueguid="267B1CCB-C019-6251-9FEF86C2B4A4B20E"/>
+					uniqueguid="B7CC2DAD-728C-74A7-60306A7948548EEF"/>
 				<inactive
-					this="CC8FC88F-D19E-DDB1-A5987B4BF39BC934"
+					this="932B8F9D-AEA8-5E56-4251292667D6C544"
 					name="inactive"
 					width="294"
 					height="50"
-					uniqueguid="CC8FC88F-D19E-DDB1-A5987B4BF39BC934"/>
+					uniqueguid="932B8F9D-AEA8-5E56-4251292667D6C544"/>
 			</states>
 			<LayoutEngine
 				type="HorizontalList"
@@ -5855,60 +5897,60 @@
 				vertical_alignment="Center"/>
 		</template_item_holder>
 		<checkbox_toggle
-			this="458D3E70-936C-FF45-6889AEF212D41263"
+			this="FEF04CA0-16C8-13BB-8B9D995D3F026E1D"
 			id="checkbox_toggle"
 			template_id="checkbox_toggle"
 			part_of_template="true"
 			uniqueguid_in_template="7F83FB2C-D99A-49C3-9E182FC5C1CDFF35"
-			uniqueguid="458D3E70-936C-FF45-6889AEF212D41263"
+			uniqueguid="FEF04CA0-16C8-13BB-8B9D995D3F026E1D"
 			dimensions="34.00,32.00"
 			priority="60"
 			sound_category="UI_GBL_TMP_CheckBox">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="CEFA1A03-C7C2-25B1-8B08319E510F1281"/>
+					uniqueguid="041448B5-7981-B232-9AA69EA069EAFD51"/>
 				<state_uniqueguid
 					name="down"
-					uniqueguid="72FB777A-2E78-AB30-67B7897E2AC989FC"/>
+					uniqueguid="AEED5511-CE01-F5BD-7E5F9BEB9BA6AF9D"/>
 				<state_uniqueguid
 					name="down_off"
-					uniqueguid="E958E055-B99A-E937-0F9D7C27656001C3"/>
+					uniqueguid="70EAFD96-CCB9-C7E2-1C2024D8DFE5B755"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="2DA0AEC2-F756-5F32-F10E44EAA2D013A1"/>
+					uniqueguid="7ADD3720-B545-C1D1-80C6F536D7C0DFE4"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="489C7F82-3674-CA8E-5C08235C7D1B64B6"/>
+					uniqueguid="57E75FDB-7DE0-F7EF-E363013CE5E87286"/>
 				<state_uniqueguid
 					name="selected"
-					uniqueguid="96BE5270-F871-2614-64CF71FC3C399DC6"/>
+					uniqueguid="A8493D86-CBCB-BFF9-B2303EC93FBC3253"/>
 				<state_uniqueguid
 					name="selected_down"
-					uniqueguid="DC262AB2-885F-067F-87B1E0538C5F5972"/>
+					uniqueguid="32242DD4-737E-178E-B96E35DA34B15FCC"/>
 				<state_uniqueguid
 					name="selected_down_off"
-					uniqueguid="4DF7CB4B-4B24-FC42-DDB08BD83DEDB69F"/>
+					uniqueguid="7892816C-1274-1493-2287EE86DA7F8CDF"/>
 				<state_uniqueguid
 					name="selected_hover"
-					uniqueguid="B097D538-A038-0965-BAB40BEE0E0E3D1D"/>
+					uniqueguid="501124A8-791B-84A2-F24C342872249988"/>
 				<state_uniqueguid
 					name="selected_inactive"
-					uniqueguid="AA5C658B-833E-1414-349AD9366C362CF4"/>
+					uniqueguid="731F5B21-2D9B-C3D7-96DB647B0EE4D670"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/checkbox_active.png"
-					uniqueguid="07F4DF0F-FAC1-B6DB-3CD46A75B9FE3331"/>
+					uniqueguid="0BD55353-4A3D-355D-8AA5F10F983D5CC7"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/checkbox_hover.png"
-					uniqueguid="C40C2F4D-AB15-5209-BF5DA39274DCA880"/>
+					uniqueguid="EF01639A-2883-5B55-48E04DD4650B55E0"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/checkbox_selected.png"
-					uniqueguid="82AE61CC-185D-FC7A-794FB5BD30C335D2"/>
+					uniqueguid="49EE357D-4082-490D-F8FC431B41E795C7"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/checkbox_selected_hover.png"
-					uniqueguid="6A27D211-718E-661A-D67D714E9DDF32C4"/>
+					uniqueguid="0777A93F-D305-A2D9-4250DFD749B1A86C"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="Checkbox"/>
@@ -5954,39 +5996,39 @@
 			</override_images>
 		</checkbox_toggle>
 		<ancillary_entry
-			this="7C225DB0-A53C-3E4E-950A815C8DEB7FF8"
+			this="762D3C7B-596C-8793-40AEAADDD193A552"
 			id="ancillary_entry"
 			template_id="ancillary_entry"
 			part_of_template="true"
 			uniqueguid_in_template="B1685FB7-F22D-4A4B-967AE3AC74EC98B4"
-			uniqueguid="7C225DB0-A53C-3E4E-950A815C8DEB7FF8"
+			uniqueguid="762D3C7B-596C-8793-40AEAADDD193A552"
 			dimensions="260.00,50.00"
 			priority="60"
 			sound_category="UI_CAM_CLICK_Character_Details_Ancillaries">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="742CE937-9F5E-834A-CABBCBB9E71B276F"/>
+					uniqueguid="B205B3FE-294D-2D92-2A0DFE9CAFA95678"/>
 				<state_uniqueguid
 					name="dragged"
-					uniqueguid="DCDB3276-3120-382D-1AE87C58B7F97D92"/>
+					uniqueguid="F503860B-6002-1C78-F99005857E5A2B69"/>
 				<state_uniqueguid
 					name="glow"
-					uniqueguid="E96E43E7-99D3-67E0-52A9443043AAD38C"/>
+					uniqueguid="F813B032-8CD0-8A35-E9AE75E823CD78D1"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="F6126937-2DA8-3AA4-7543BC8FA9421A33"/>
+					uniqueguid="A29A1AC6-6ABB-7B31-1AD9CD8713D362BB"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="17E9C989-72D2-EBB6-661666B7DD97E02B"/>
+					uniqueguid="1132E503-BBFD-B4EF-1160CD276071F5D7"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/selectable_non_button_tile_bg.png"
-					uniqueguid="8C2DABE4-8C50-9C14-45A55A5ACBDE162A"/>
+					uniqueguid="4FAE05F2-5E00-D891-7BBA3FCDA2090F7F"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/selectable_non_button_frame_normal.png"
-					uniqueguid="4A05EF02-C42F-0FD1-B72B3980EE3AD0EA"/>
+					uniqueguid="3D8868D9-E74B-195F-E031690104CBBC0D"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -6073,18 +6115,18 @@
 			</override_images>
 		</ancillary_entry>
 		<dy_label
-			this="DD0B7AB3-E88F-560D-8309950129CA3A13"
+			this="C151A2EE-4ABD-EBD3-47D97AD42A405BD1"
 			id="dy_label"
 			part_of_template="true"
 			uniqueguid_in_template="0D10A754-06C5-44C2-AFF4862B40BA011C"
-			uniqueguid="DD0B7AB3-E88F-560D-8309950129CA3A13"
+			uniqueguid="C151A2EE-4ABD-EBD3-47D97AD42A405BD1"
 			dimensions="260.00,25.00"
 			dock_point="Top Left"
 			priority="60">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="NewState"
-					uniqueguid="8BF06725-FAC5-BCD1-D53C660EFA4697DC"/>
+					uniqueguid="B462F172-C4B6-7AA2-6321C1D6F46EFF3B"/>
 			</state_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -6106,21 +6148,21 @@
 			</localised_texts>
 		</dy_label>
 		<dy_name
-			this="A16D87DB-383E-BE58-9FE3B4C6F2E90CF9"
+			this="2AA42186-6E1E-AC26-C70709071A2302C1"
 			id="dy_name"
 			part_of_template="true"
 			uniqueguid_in_template="50B040AF-A791-4992-B3CD5911BD9FE5DE"
-			uniqueguid="A16D87DB-383E-BE58-9FE3B4C6F2E90CF9"
+			uniqueguid="2AA42186-6E1E-AC26-C70709071A2302C1"
 			dimensions="231.00,30.00"
 			dock_point="Bottom Left"
 			priority="60">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="E9BD451B-6324-9D24-9341CA015810F0FE"/>
+					uniqueguid="FDDBB129-50C5-899E-25CAFA06BBE282A1"/>
 				<state_uniqueguid
 					name="round"
-					uniqueguid="66F44F37-85B5-CD06-09FFB2A9FADF080C"/>
+					uniqueguid="22E27F40-10CC-D1C1-002FACA36F939D34"/>
 			</state_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -6147,11 +6189,11 @@
 			</localised_texts>
 		</dy_name>
 		<magic_effect
-			this="A07C8C0F-C98E-6D1E-C7F2603862624C2D"
+			this="BA6DFCFC-EA9B-AC3E-A06F7BD0472B14BF"
 			id="magic_effect"
 			part_of_template="true"
 			uniqueguid_in_template="1F7BCAF9-6C1A-4276-924DF84BBFCF3676"
-			uniqueguid="A07C8C0F-C98E-6D1E-C7F2603862624C2D"
+			uniqueguid="BA6DFCFC-EA9B-AC3E-A06F7BD0472B14BF"
 			dimensions="124.00,124.00"
 			dock_point="Center"
 			offset="-102.00,0.00"
@@ -6159,7 +6201,7 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="96ED50F1-28D0-0050-838F99FDDAB5D90C"/>
+					uniqueguid="3B6A2540-359B-FB8E-2561FA607B993CBC"/>
 			</state_uniqueguids>
 			<localised_texts>
 				<localised_text/>
@@ -6172,11 +6214,11 @@
 			</override_images>
 		</magic_effect>
 		<equipment_items_frame
-			this="13CF5734-4146-1EFC-9B5032F0DBB2625E"
+			this="64159AAD-4F9C-5142-47F44E110D120687"
 			id="equipment_items_frame"
 			part_of_template="true"
 			uniqueguid_in_template="FD2ED649-11A0-4EBC-9BF4A42665E1885B"
-			uniqueguid="13CF5734-4146-1EFC-9B5032F0DBB2625E"
+			uniqueguid="64159AAD-4F9C-5142-47F44E110D120687"
 			dimensions="77.00,79.00"
 			dock_point="Center Left"
 			offset="-10.00,0.00"
@@ -6184,48 +6226,48 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="common"
-					uniqueguid="3AA60F75-0672-55EE-B5E10687DC899B09"/>
+					uniqueguid="1B632F88-A08C-473F-105E539B9AE92B90"/>
 				<state_uniqueguid
 					name="crafted"
-					uniqueguid="BA1EAE7E-97CA-EE53-B080A4B271559D8E"/>
+					uniqueguid="BF7B68AE-5B93-889E-C9FA983D2B4EF124"/>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="BCFDE896-9C01-8D9F-446F88F719E5443D"/>
+					uniqueguid="EBA435A4-68F1-9C12-07E4898185462774"/>
 				<state_uniqueguid
 					name="legendary"
-					uniqueguid="131BCE36-20ED-E693-1C4F5F2E8D6D48AA"/>
+					uniqueguid="B2147D3F-0574-AB69-C7E36B89EC3C7874"/>
 				<state_uniqueguid
 					name="rare"
-					uniqueguid="CA011E68-3335-8CEC-77123FB24A74F79D"/>
+					uniqueguid="9E17FFCC-E68E-2DBC-EA22A383EC15164C"/>
 				<state_uniqueguid
 					name="round"
-					uniqueguid="362B9427-A8A0-9DB6-14E29BB933EB15DC"/>
+					uniqueguid="D29B50FB-7EA4-0D06-AE079ABAD14DB842"/>
 				<state_uniqueguid
 					name="uncommon"
-					uniqueguid="1A45B908-3ED3-4EA9-1D1065A3343E0778"/>
+					uniqueguid="7AADCEC0-0BBB-045F-FF73D660569E9775"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame.png"
-					uniqueguid="3403653B-98D3-E90D-209A4223DE8A509C"/>
+					uniqueguid="901DF6C2-12DE-1BA4-E98BCB2CD2FAE06C"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/item_frame.png"
-					uniqueguid="EB2197EB-03F2-72D6-961324631E153612"/>
+					uniqueguid="57A83395-661B-F183-1B377D34FA7DEB48"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame_common.png"
-					uniqueguid="D74754B6-0BAC-0808-5B42AA95157A1371"/>
+					uniqueguid="8716509E-7370-B551-D7FFAC9608A48951"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame_uncommon.png"
-					uniqueguid="C2D2F043-CE58-7087-7D52C4F7061DA987"/>
+					uniqueguid="4F1BDD5F-4ECB-BE60-510ADF3C3F55EB7F"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame_legendary.png"
-					uniqueguid="757359EA-8E9D-9EB4-2AAEEBAEEA84AF50"/>
+					uniqueguid="8023A0D7-7EBC-517F-469F0268D3A8BBD2"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame_rare.png"
-					uniqueguid="4D04DDC2-BADD-0783-CB874DDAB198E5B5"/>
+					uniqueguid="83127080-3653-0BB6-637C9FE59BC532E3"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_frame_crafted.png"
-					uniqueguid="06115548-CAFD-34D8-844AE8B661ADAAB3"/>
+					uniqueguid="012DFB8F-962F-C384-4744007CBFBE7469"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -6274,26 +6316,26 @@
 			</override_images>
 		</equipment_items_frame>
 		<dy_icon
-			this="E85662DD-410D-B9A9-160D4D9590FA3248"
+			this="06AC5C01-02F8-16B9-EDCADD7A46E20A06"
 			id="dy_icon"
 			part_of_template="true"
 			uniqueguid_in_template="680B51A2-F0F9-455E-A61F00998C6F16C3"
-			uniqueguid="E85662DD-410D-B9A9-160D4D9590FA3248"
+			uniqueguid="06AC5C01-02F8-16B9-EDCADD7A46E20A06"
 			dimensions="77.00,79.00"
 			dock_point="Center"
 			priority="60">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="4DE82F65-D300-0DAA-FD2B31118C6B5C75"/>
+					uniqueguid="F1D4151B-8539-8AF7-8F74F91EBFFCE329"/>
 				<state_uniqueguid
 					name="round"
-					uniqueguid="101349A3-4398-8D8C-87C810B2E0FC327F"/>
+					uniqueguid="B69B98B0-AFE9-0040-02AA42DA4DEFCA2C"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/equipment_items_weapon.png"
-					uniqueguid="70DEA78A-ADC8-6086-28FC20FBAB06859D"/>
+					uniqueguid="538A6C9A-06EA-041B-5040D108B07C8B2B"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -6319,11 +6361,11 @@
 			</override_images>
 		</dy_icon>
 		<cooldown
-			this="78F6E1BE-5848-95FB-2238FCC2D82BECAF"
+			this="9070DED9-90D6-739A-0F30AE1D1EC7DD13"
 			id="cooldown"
 			part_of_template="true"
 			uniqueguid_in_template="68B5EBEC-CF4F-4D83-A41F7993F56FE5D8"
-			uniqueguid="78F6E1BE-5848-95FB-2238FCC2D82BECAF"
+			uniqueguid="9070DED9-90D6-739A-0F30AE1D1EC7DD13"
 			dimensions="59.00,34.00"
 			dock_point="Top Right"
 			is_visible="false"
@@ -6332,12 +6374,12 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="NewState"
-					uniqueguid="56F5E89F-2EB5-9F0A-A9E22FE9E1AE6F3A"/>
+					uniqueguid="78DCDE75-F3F1-B906-1A8B6DF4581DE46C"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/turns_banner.png"
-					uniqueguid="10B0D4E8-58F2-EE28-5A8BC9976B1A0309"/>
+					uniqueguid="1269682E-9237-5A9C-C19F2F5D7DC3259E"/>
 			</component_image_uniqueguids>
 			<localised_texts>
 				<localised_text/>
@@ -6351,26 +6393,26 @@
 			</override_images>
 		</cooldown>
 		<assigned_char_portrait
-			this="D0FED86E-96FB-A922-2C6D7A4A3C98D070"
+			this="92C1F696-55A0-4D4D-D43BFE059AAA84B0"
 			id="assigned_char_portrait"
 			part_of_template="true"
 			uniqueguid_in_template="5640EEEB-7968-4822-8A44066CC35CF66F"
-			uniqueguid="D0FED86E-96FB-A922-2C6D7A4A3C98D070"
+			uniqueguid="92C1F696-55A0-4D4D-D43BFE059AAA84B0"
 			dimensions="23.00,50.00"
 			dock_point="Center Right"
 			priority="60">
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="3E53FC12-EBE2-0001-94F1D9663A06ECC4"/>
+					uniqueguid="BCA59C8C-18D7-370F-FB071CE1C4D9BC03"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/unit_card_ph.png"
-					uniqueguid="919BE4F1-26E6-180A-F5E98679E7391496"/>
+					uniqueguid="6662F7C3-947E-724E-A4F6A02B1249745D"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/unit_card_build_frame.png"
-					uniqueguid="2A847449-7CF2-DCA2-0BABD79DD296A86C"/>
+					uniqueguid="5F34EB95-2F8B-FB83-25B444167C70A60E"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -6418,11 +6460,11 @@
 			</override_images>
 		</assigned_char_portrait>
 		<forces_icon
-			this="0E3CE402-6C1A-ED93-04938AF32422E7BD"
+			this="BCB59617-3848-089A-BF8835F06F5AE8AE"
 			id="forces_icon"
 			part_of_template="true"
 			uniqueguid_in_template="8E441238-928A-4D0D-91BCA0F15AB4CB16"
-			uniqueguid="0E3CE402-6C1A-ED93-04938AF32422E7BD"
+			uniqueguid="BCB59617-3848-089A-BF8835F06F5AE8AE"
 			dimensions="18.00,18.00"
 			dock_point="Bottom Left"
 			offset="-2.00,1.00"
@@ -6430,12 +6472,12 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="army"
-					uniqueguid="0AFC600F-3D7D-7718-A9ACA7BD6D9C912B"/>
+					uniqueguid="1952C3ED-DB8D-DAEB-B66B7DFA13908184"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/icon_army.png"
-					uniqueguid="562BA69E-C289-0808-2CE3E79D87208523"/>
+					uniqueguid="D176C765-C951-7D82-92AEA9ACE462BFA7"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -6472,11 +6514,11 @@
 			</override_images>
 		</forces_icon>
 		<dy_set_icon
-			this="21170238-B07D-F25F-8D1437136FFFC444"
+			this="79403C76-0F97-FE21-517E7158A6339396"
 			id="dy_set_icon"
 			part_of_template="true"
 			uniqueguid_in_template="F7839F1E-96E8-4D70-82BF442C000DC388"
-			uniqueguid="21170238-B07D-F25F-8D1437136FFFC444"
+			uniqueguid="79403C76-0F97-FE21-517E7158A6339396"
 			dimensions="24.00,24.00"
 			dock_point="Bottom Left"
 			tooltips_localised="false"
@@ -6484,12 +6526,12 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="A680DCA2-EE78-7735-79CBCEFA87945C63"/>
+					uniqueguid="B56B24C2-1D34-FA0B-993E8662F9C32DE4"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/icon_item_set.png"
-					uniqueguid="F0E93D78-3F71-1B9F-D8A4832C526D3DCD"/>
+					uniqueguid="E1713231-CC84-088E-93D9EE08738DD3BB"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -6533,12 +6575,12 @@
 			</override_images>
 		</dy_set_icon>
 		<vslider
-			this="8F7EBCB1-B090-CCBF-39EC147554D7626A"
+			this="BF34B4A4-8D1F-D4E1-01C9EEE28835535A"
 			id="vslider"
 			template_id="parchment_slider_vertical"
 			part_of_template="true"
 			uniqueguid_in_template="6C253EE7-62DB-42FC-967ED9468F399339"
-			uniqueguid="8F7EBCB1-B090-CCBF-39EC147554D7626A"
+			uniqueguid="BF34B4A4-8D1F-D4E1-01C9EEE28835535A"
 			dimensions="20.00,121.00"
 			dock_point="Center Right"
 			offset="-17.00,22.00"
@@ -6546,15 +6588,15 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="91398BC5-D693-7FBC-0370C925C8B8E9BC"/>
+					uniqueguid="B76C8AB1-C9CF-F912-26FECCA30F6E410E"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="7D72D1EA-515E-41A7-2C2E66716B59E954"/>
+					uniqueguid="939422BF-F9E1-A2BF-4E9DAF0129606E42"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_mid.png"
-					uniqueguid="E077F0EB-99AA-8C78-7DC17D2CA5E61B0B"/>
+					uniqueguid="BB0B6BEF-F795-5709-9FC84E9256FB114A"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="VSlider"/>
@@ -6596,11 +6638,11 @@
 			</override_images>
 		</vslider>
 		<frame_top
-			this="A99E3487-5E09-E282-1A0F17B602105301"
+			this="F5B3DB78-7BED-8B41-C07D2ED2A46974AE"
 			id="frame_top"
 			part_of_template="true"
 			uniqueguid_in_template="7CE59DB6-48EA-4C97-9ED6752EE53823C3"
-			uniqueguid="A99E3487-5E09-E282-1A0F17B602105301"
+			uniqueguid="F5B3DB78-7BED-8B41-C07D2ED2A46974AE"
 			dimensions="20.00,24.00"
 			dock_point="Top Center"
 			offset="1.00,-24.00"
@@ -6608,12 +6650,12 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="NewState"
-					uniqueguid="F322EB90-C6BC-5006-863E0F209074EC8E"/>
+					uniqueguid="E74D6289-82D1-C058-36179D04E96FEB4F"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_top.png"
-					uniqueguid="E1C911EA-12F5-2B93-FFAD0B6298D94292"/>
+					uniqueguid="7E8EFE58-AFF7-6474-6150BA8930043246"/>
 			</component_image_uniqueguids>
 			<user_properties>
 				<property
@@ -6634,11 +6676,11 @@
 			</override_images>
 		</frame_top>
 		<frame_bottom
-			this="4ABE3CAE-0A16-8FCC-828E77E62CA5CC2F"
+			this="44C79B99-9736-1D2B-5867E38658ECBE51"
 			id="frame_bottom"
 			part_of_template="true"
 			uniqueguid_in_template="7C0BF9D5-3175-4CEA-AAA912149CDA2D7D"
-			uniqueguid="4ABE3CAE-0A16-8FCC-828E77E62CA5CC2F"
+			uniqueguid="44C79B99-9736-1D2B-5867E38658ECBE51"
 			dimensions="19.00,24.00"
 			dock_point="Bottom Center"
 			offset="0.00,24.00"
@@ -6646,12 +6688,12 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="NewState"
-					uniqueguid="1188EF62-B738-463E-16DF74E5E7D938CB"/>
+					uniqueguid="18191FCB-10E5-0706-669DA7A20655887D"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_bottom.png"
-					uniqueguid="D933725F-D26D-0445-1A98EE41C300F95A"/>
+					uniqueguid="0E5422A7-A850-F18F-EBCFF2635B1ADB33"/>
 			</component_image_uniqueguids>
 			<user_properties>
 				<property
@@ -6672,11 +6714,11 @@
 			</override_images>
 		</frame_bottom>
 		<handle
-			this="687ED4A0-0164-C02D-8A25C3CE98423709"
+			this="15979915-B9C3-B605-538F0505F9A19CCB"
 			id="handle"
 			part_of_template="true"
 			uniqueguid_in_template="6B2825FF-80AB-4E6D-9AAD032FDA71D153"
-			uniqueguid="687ED4A0-0164-C02D-8A25C3CE98423709"
+			uniqueguid="15979915-B9C3-B605-538F0505F9A19CCB"
 			dimensions="18.00,39.00"
 			offset="2.00,0.00"
 			priority="60"
@@ -6684,24 +6726,24 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="CA7DB7F5-C385-E46C-2531B25A3756C1D9"/>
+					uniqueguid="358EA639-7533-0794-BC2F646311617D64"/>
 				<state_uniqueguid
 					name="down_off"
-					uniqueguid="2D9FA35A-B90A-BCF5-DA6F57B33DD03B0E"/>
+					uniqueguid="771ADAC0-1AAE-36AB-F20A196BF702AB7E"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="D807B69F-914C-FB81-A113E589C7158706"/>
+					uniqueguid="A3929C55-0010-8ECC-BB5F84719DE0E7C7"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="220BF5CE-2654-31B3-84EEF1BB86C687F3"/>
+					uniqueguid="BB729B42-4376-EA11-76323B037FDBC1AE"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_handle.png"
-					uniqueguid="B7709DA0-A046-4D0D-09E67BC2FD5F8B31"/>
+					uniqueguid="24D532A2-3DDA-4ACA-1A9CF907A595ABED"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_handle_underlay.png"
-					uniqueguid="590572A1-60F1-62AE-B71F7CDCA660A84E"/>
+					uniqueguid="F7630ACB-22AF-09D9-DEEBDD1015370854"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="VSliderHandle"/>
@@ -6732,11 +6774,11 @@
 			</override_images>
 		</handle>
 		<top
-			this="A179CA95-3921-E8C6-5BC688E1704DE104"
+			this="643143BA-A427-E57A-9B6BB49097EC088E"
 			id="top"
 			part_of_template="true"
 			uniqueguid_in_template="BEE2A27D-90CE-46BB-A4B29AD04E9B9ED0"
-			uniqueguid="A179CA95-3921-E8C6-5BC688E1704DE104"
+			uniqueguid="643143BA-A427-E57A-9B6BB49097EC088E"
 			dimensions="15.00,22.00"
 			dock_point="Top Center"
 			offset="1.00,-23.00"
@@ -6745,30 +6787,30 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="7761E05F-650E-CEF6-2073C6D52194C24B"/>
+					uniqueguid="9C1ABFC3-D5D9-B2F3-990A346E0E0C046F"/>
 				<state_uniqueguid
 					name="down"
-					uniqueguid="E46C3EFF-CB05-AB4E-2807C40423E7F954"/>
+					uniqueguid="7A82285A-F93C-6FD4-0CE00AB06042E405"/>
 				<state_uniqueguid
 					name="down_off"
-					uniqueguid="D8291CAA-21FA-B0B7-CC7A3E0AE02A3E41"/>
+					uniqueguid="0AD2001D-8A61-13EB-432BA623A5BFC59A"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="4A02BCBF-89E7-DA0C-CE5167064ED92545"/>
+					uniqueguid="4EDA15BE-14EF-9774-70A42913CBFC558F"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="73EEE659-C0C7-5DA6-F84602D9AE28BA1C"/>
+					uniqueguid="8408BC91-9B7D-C513-8C0E2021F4D8E437"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_top_active.png"
-					uniqueguid="21E0A3C4-C894-8426-1C4199F2903F3DCB"/>
+					uniqueguid="772E2B90-898E-2757-0E7489FB0DE2571F"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_top_pressed.png"
-					uniqueguid="F1391050-9541-3F9D-C879A4962BE301BC"/>
+					uniqueguid="29A701E5-1784-5793-66DC22562BF5960D"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_top_hover.png"
-					uniqueguid="B405C433-BB2C-1E27-0D11D656F49D0454"/>
+					uniqueguid="35F5924A-B2E7-41BE-9DB31B6A03EFD7BB"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="SliderDecrementButton"/>
@@ -6809,11 +6851,11 @@
 			</override_images>
 		</top>
 		<bottom
-			this="113D66E4-21C8-5995-0F076C5B8FB816B0"
+			this="944C930E-1F35-C1B3-FED121213D5B820B"
 			id="bottom"
 			part_of_template="true"
 			uniqueguid_in_template="14EE31B8-28AF-4A50-93B1E0AF78E85719"
-			uniqueguid="113D66E4-21C8-5995-0F076C5B8FB816B0"
+			uniqueguid="944C930E-1F35-C1B3-FED121213D5B820B"
 			dimensions="15.00,22.00"
 			dock_point="Bottom Center"
 			offset="1.00,21.00"
@@ -6822,30 +6864,30 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="AC84CBB9-02FB-2657-0D9F51B3D0505D8C"/>
+					uniqueguid="0F4164E5-F75C-548C-DF56505179E01EAD"/>
 				<state_uniqueguid
 					name="down"
-					uniqueguid="427FC742-462A-4A43-9CB38AC43C5D8094"/>
+					uniqueguid="E5376947-4B0A-7ECE-84ACA67AB7654F83"/>
 				<state_uniqueguid
 					name="down_off"
-					uniqueguid="B677EC56-81E4-AB3C-7C7F4204528AB94A"/>
+					uniqueguid="64418B7E-F8EC-9D0B-C4F8D05D41DF12FE"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="DBB748C0-8364-3D3F-578A84E6A868B4AF"/>
+					uniqueguid="421BE304-D197-8205-BFCC484499810739"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="EB3A7914-CB27-1752-8124712228829327"/>
+					uniqueguid="E48A9593-7AC6-F512-33964CC8F20E3AEA"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_bottom_active.png"
-					uniqueguid="52C16A73-DA88-8D66-D297231CE0D483E6"/>
+					uniqueguid="F49257B7-2550-C6BB-E5E9E7A001FC1CB9"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_bottom_pressed.png"
-					uniqueguid="39AC56CC-2ACC-A74A-8214654084E4D9E8"/>
+					uniqueguid="244B08B1-2EFF-B68C-132D8A5269B4ECAC"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/slider_vertical_bottom_hover.png"
-					uniqueguid="6D65EDA0-2D43-5CDC-BED87E6100129DF8"/>
+					uniqueguid="1250CF35-B880-96F4-981782D250D8A7A0"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="SliderIncrementButton"/>
@@ -6886,12 +6928,12 @@
 			</override_images>
 		</bottom>
 		<tab_magic_items
-			this="F6FB7AC2-5243-9D70-18B4D7FB713866ED"
+			this="C47388A0-7EA8-5B06-BC8A067A4C6794E2"
 			id="tab_magic_items"
 			template_id="square_medium_text_tab_toggle"
 			part_of_template="true"
 			uniqueguid_in_template="5DCAE249-9E77-46AE-9C5E448BC42DD346"
-			uniqueguid="F6FB7AC2-5243-9D70-18B4D7FB713866ED"
+			uniqueguid="C47388A0-7EA8-5B06-BC8A067A4C6794E2"
 			dimensions="200.00,40.00"
 			dock_point="Top Center"
 			offset="-210.00,66.00"
@@ -6900,66 +6942,66 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="703B2823-BA01-54E4-A8DD61B384F672E0"/>
+					uniqueguid="E3C2DC91-8D9B-D9D3-348C6FD084043706"/>
 				<state_uniqueguid
 					name="down"
-					uniqueguid="C1B35392-012C-1FB0-C943795FA3B46ACB"/>
+					uniqueguid="51C1520C-C7F1-6D00-60D61DA013F31CEC"/>
 				<state_uniqueguid
 					name="down_off"
-					uniqueguid="9AC097D9-34F8-5761-7820F025DE0A7CD8"/>
+					uniqueguid="8B03D395-5491-2070-C166370924E6BC15"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="01022B00-A3A4-32D1-A909C1F1156B97E0"/>
+					uniqueguid="B48B6CBC-55CA-B277-F1AE61B35F361821"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="76129F8C-B7A1-4481-65BB882C1D36DAB0"/>
+					uniqueguid="95787B5D-9E50-FBBB-5E766CAC40108957"/>
 				<state_uniqueguid
 					name="selected"
-					uniqueguid="20450BA8-7D32-251F-E264E98914902D72"/>
+					uniqueguid="2AE659F2-9B59-ED19-B1ED8CD9FA615439"/>
 				<state_uniqueguid
 					name="selected_down"
-					uniqueguid="E5CCC5F9-1F62-8660-70B89369F1352DFD"/>
+					uniqueguid="EC30A714-4F9E-E44F-913CCABB8736DA6D"/>
 				<state_uniqueguid
 					name="selected_down_off"
-					uniqueguid="6367E1D6-9310-0C33-F95C9DEA31A30F67"/>
+					uniqueguid="A14EF67B-19A8-0FC9-30520F7BCB47B3B1"/>
 				<state_uniqueguid
 					name="selected_hover"
-					uniqueguid="15D3AA7B-9822-E484-885369E9F7343A55"/>
+					uniqueguid="977A5176-982D-B8FC-7C35B98578794FF9"/>
 				<state_uniqueguid
 					name="selected_inactive"
-					uniqueguid="7E51E4CB-1221-68F0-798D3F5001A75D3C"/>
+					uniqueguid="C1E391EE-9FE0-BD09-6ADCA42B40514887"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_pressed.png"
-					uniqueguid="ECFB7CF4-DB6D-8C98-F28CE2D404A7A39D"/>
+					uniqueguid="BEF295EB-6206-1882-15E9A5E45BF966AB"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_active.png"
-					uniqueguid="0FD31759-CD2F-E132-C9950B72CBCA12E8"/>
+					uniqueguid="6496F4EC-03BB-EF9A-A4D4F18E7D8A77EC"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_hover.png"
-					uniqueguid="06ADFD07-7ACE-F635-F7224F4223C646B5"/>
+					uniqueguid="1549C8A0-E2EE-96E5-6E0A585F40F7F7B2"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_inactive.png"
-					uniqueguid="AAC066BA-00C2-CC02-0E8A16CECEEEB4BE"/>
+					uniqueguid="11FD2C9C-A74B-DF2D-A92866936208DAE5"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected.png"
-					uniqueguid="70FC4EB5-7460-07A5-44D144B2761AFC2A"/>
+					uniqueguid="A9BF783D-DA9F-5C53-CE3346FD19A6D22B"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected_hover.png"
-					uniqueguid="786A7580-ECDD-DF08-2E6819AEFF2A733F"/>
+					uniqueguid="CEE5477A-2A41-9209-6107952546B4F170"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected_inactive.png"
-					uniqueguid="E5FF8F1B-7231-38FC-76D027D74F8CECF9"/>
+					uniqueguid="730037EF-D4DB-C41E-D34260A91C4B912B"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_underlay.png"
-					uniqueguid="D5BD3BD1-501E-C0EE-B8CB6FC62D484CF8"/>
+					uniqueguid="873F2727-69F0-2874-94B9F1344B4B7A3D"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected_underlay.png"
-					uniqueguid="C3EFB6BD-3418-A5B2-10017C23F4B04BD1"/>
+					uniqueguid="0D1009E9-B0D2-1D18-487C4400B84D0477"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_overlay.png"
-					uniqueguid="EC335B91-FD9E-7FE7-B9F27B8FF6B90954"/>
+					uniqueguid="2D205AF0-3973-A0E0-ADDF59B849E250AE"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="StatePropagatorCallback"/>
@@ -7011,11 +7053,11 @@
 			</override_images>
 		</tab_magic_items>
 		<button_flame
-			this="2019A099-EA3E-FF8D-0A63E467FE20BDAE"
+			this="BE8B61AD-E672-48E4-111918DB0EFAD63B"
 			id="button_flame"
 			part_of_template="true"
 			uniqueguid_in_template="7000B340-9B97-4C8A-828D153BEF0AF028"
-			uniqueguid="2019A099-EA3E-FF8D-0A63E467FE20BDAE"
+			uniqueguid="BE8B61AD-E672-48E4-111918DB0EFAD63B"
 			dimensions="157.00,22.00"
 			dock_point="Center"
 			offset="0.00,-6.00"
@@ -7023,7 +7065,7 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="E49844D7-2394-DE29-52C35102821627FC"/>
+					uniqueguid="47745498-DBF0-CF54-2FD0EE716A6BED5A"/>
 			</state_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -7059,16 +7101,16 @@
 			</override_images>
 		</button_flame>
 		<button_txt
-			this="CFAE3688-D869-F479-B70EDBACD9DEB186"
+			this="F97F4CF7-6170-42D8-99A2A411619CD271"
 			id="button_txt"
 			offset="15.00,6.00"
 			docking="Center"
 			dock_offset="0.00,-4.00"
 			component_anchor_point="0.50,0.50"
 			tooltipslocalised="true"
-			uniqueguid="CFAE3688-D869-F479-B70EDBACD9DEB186"
-			currentstate="9EA130C9-FAE0-EB21-705F8B44C28AC4EE"
-			defaultstate="9EA130C9-FAE0-EB21-705F8B44C28AC4EE">
+			uniqueguid="F97F4CF7-6170-42D8-99A2A411619CD271"
+			currentstate="C2255284-DE3B-14C9-E03F67BB8EC4D945"
+			defaultstate="C2255284-DE3B-14C9-E03F67BB8EC4D945">
 			<userproperties>
 				<property
 					name="dynamic_child"
@@ -7076,11 +7118,11 @@
 			</userproperties>
 			<states>
 				<default
-					this="9EA130C9-FAE0-EB21-705F8B44C28AC4EE"
+					this="C2255284-DE3B-14C9-E03F67BB8EC4D945"
 					name="default"
 					width="157"
 					height="22"
-					uniqueguid="9EA130C9-FAE0-EB21-705F8B44C28AC4EE">
+					uniqueguid="C2255284-DE3B-14C9-E03F67BB8EC4D945">
 					<component_text
 						text="Magic Items"
 						textvalign="Center"
@@ -7095,12 +7137,12 @@
 			</states>
 		</button_txt>
 		<tab_banners
-			this="E0C5A33E-78D0-3996-51B7345EA282D23C"
+			this="A83596A1-521D-B6FA-F770752A40BEA581"
 			id="tab_banners"
 			template_id="square_medium_text_tab_toggle"
 			part_of_template="true"
 			uniqueguid_in_template="5DCAE249-9E77-46AE-9C5E448BC42DD346"
-			uniqueguid="E0C5A33E-78D0-3996-51B7345EA282D23C"
+			uniqueguid="A83596A1-521D-B6FA-F770752A40BEA581"
 			dimensions="200.00,40.00"
 			dock_point="Top Center"
 			offset="0.00,66.00"
@@ -7109,66 +7151,66 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="B54C3849-9FEF-B218-9330D7AF6224F300"/>
+					uniqueguid="DF06DA08-D615-B832-2E902A01AC96D3C4"/>
 				<state_uniqueguid
 					name="down"
-					uniqueguid="CF1D63F1-1012-FB3E-BE4039F2AECF2890"/>
+					uniqueguid="B80D9FFD-FE1F-8916-C1DB5CE182A20F27"/>
 				<state_uniqueguid
 					name="down_off"
-					uniqueguid="73962FE4-B716-A36A-7003B60E4265B318"/>
+					uniqueguid="FC9FDEF0-246D-456F-981BB5AD5B500026"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="71578975-3191-CA68-E593A57ED0AE85F0"/>
+					uniqueguid="817F339D-5B47-B9F7-081703726D248D57"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="5CA6096E-232B-B2D2-2C029B08DE286090"/>
+					uniqueguid="12F4237A-BEAE-CF30-A1D9DE9244095877"/>
 				<state_uniqueguid
 					name="selected"
-					uniqueguid="66683D50-F705-71AF-C98E0E917099F8FE"/>
+					uniqueguid="00C0398B-63D2-D8E5-73FE584FC53CF6C1"/>
 				<state_uniqueguid
 					name="selected_down"
-					uniqueguid="BC055A8A-0908-6799-A3A9046A55075E90"/>
+					uniqueguid="578899B9-CC7D-729B-9B5E66D35E922EB2"/>
 				<state_uniqueguid
 					name="selected_down_off"
-					uniqueguid="09DEF5ED-6043-5AA2-C8763ECBB3880E37"/>
+					uniqueguid="C21EA267-D8D0-9938-2A331D342C4BE6D1"/>
 				<state_uniqueguid
 					name="selected_hover"
-					uniqueguid="B4E9F1F7-B539-BDCE-990EF1D61EA03FFA"/>
+					uniqueguid="33B42B7F-2D14-9558-F9E25D8D366371D1"/>
 				<state_uniqueguid
 					name="selected_inactive"
-					uniqueguid="D336A38D-9C61-EE71-D030CEC6553FE7C6"/>
+					uniqueguid="DF0B24DB-5D8A-D0C7-43FB2AA7112CD30F"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_pressed.png"
-					uniqueguid="E9C0166A-E88E-761D-833FEE33E0CFFE44"/>
+					uniqueguid="7890784E-32E3-8BD7-3736B160F8A34FFB"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_active.png"
-					uniqueguid="89CABD91-771A-CE74-3F6EA84ED31EA554"/>
+					uniqueguid="599F9F17-2353-9290-D15B74758D7079F8"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_hover.png"
-					uniqueguid="EC3291E6-9A84-3865-001084198F4B4391"/>
+					uniqueguid="D9578346-7BC2-E772-D485CF345A7D8567"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_inactive.png"
-					uniqueguid="A2BD2D02-FC50-75F0-729406807C0E65E0"/>
+					uniqueguid="C3D35871-6F57-001D-AB1D33F61B89E0F3"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected.png"
-					uniqueguid="1A32EA76-E156-8DEE-9A52E7F78C34008E"/>
+					uniqueguid="A05C6DFE-4B1E-85D7-71FDDAFF6ACD0702"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected_hover.png"
-					uniqueguid="D6705743-34CE-DED1-3BF02A816DF106B7"/>
+					uniqueguid="ABAD371A-1398-552F-6DEA7E2774C77B75"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected_inactive.png"
-					uniqueguid="0ECEAA01-002B-A8E4-20778AC40F7385AF"/>
+					uniqueguid="3E4616CC-4323-EE9D-670D7A069D633267"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_underlay.png"
-					uniqueguid="52D9E8E4-1DFB-6313-46C238CF7AF5B336"/>
+					uniqueguid="FFB25AE3-85C5-424A-80F2829A6A2191DC"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected_underlay.png"
-					uniqueguid="57761DF7-29C2-AAEC-D60195C54AE1164D"/>
+					uniqueguid="0712F47D-D096-F880-99C444A61690F1C4"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_overlay.png"
-					uniqueguid="E908E2C0-528D-5647-9D96C9B9CF9B266B"/>
+					uniqueguid="63F070BF-BA5A-0950-BBBB8ECF329CB67C"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="StatePropagatorCallback"/>
@@ -7220,11 +7262,11 @@
 			</override_images>
 		</tab_banners>
 		<button_flame
-			this="6F089C1E-4E7F-263D-F7901E18901E1AFF"
+			this="A75C8A47-F0E0-878F-8BE3A39163C6DA45"
 			id="button_flame"
 			part_of_template="true"
 			uniqueguid_in_template="7000B340-9B97-4C8A-828D153BEF0AF028"
-			uniqueguid="6F089C1E-4E7F-263D-F7901E18901E1AFF"
+			uniqueguid="A75C8A47-F0E0-878F-8BE3A39163C6DA45"
 			dimensions="157.00,22.00"
 			dock_point="Center"
 			offset="0.00,-6.00"
@@ -7232,7 +7274,7 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="9B933C83-B92A-69CD-90CB6B8AE6551178"/>
+					uniqueguid="71F91613-6C10-024F-DD764828F39D2D2C"/>
 			</state_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -7268,16 +7310,16 @@
 			</override_images>
 		</button_flame>
 		<button_txt
-			this="64619A31-68F0-7522-5C8CE872B972AB13"
+			this="AAEAE805-A6FE-E27C-582AB2FBAEF94420"
 			id="button_txt"
 			offset="15.00,6.00"
 			docking="Center"
 			dock_offset="0.00,-4.00"
 			component_anchor_point="0.50,0.50"
 			tooltipslocalised="true"
-			uniqueguid="64619A31-68F0-7522-5C8CE872B972AB13"
-			currentstate="748D84F9-AE52-6E22-CBB3134A081CEBDD"
-			defaultstate="748D84F9-AE52-6E22-CBB3134A081CEBDD">
+			uniqueguid="AAEAE805-A6FE-E27C-582AB2FBAEF94420"
+			currentstate="A4394550-988A-AB10-EBA5141EA7E004AC"
+			defaultstate="A4394550-988A-AB10-EBA5141EA7E004AC">
 			<userproperties>
 				<property
 					name="dynamic_child"
@@ -7285,11 +7327,11 @@
 			</userproperties>
 			<states>
 				<default
-					this="748D84F9-AE52-6E22-CBB3134A081CEBDD"
+					this="A4394550-988A-AB10-EBA5141EA7E004AC"
 					name="default"
 					width="157"
 					height="22"
-					uniqueguid="748D84F9-AE52-6E22-CBB3134A081CEBDD">
+					uniqueguid="A4394550-988A-AB10-EBA5141EA7E004AC">
 					<component_text
 						text="Banners"
 						textvalign="Center"
@@ -7304,12 +7346,12 @@
 			</states>
 		</button_txt>
 		<tab_followers
-			this="00016301-ACE3-300A-F93BF6EC8E5A1BF5"
+			this="0EC3EBE0-F786-F32B-E4FCE0FF08AE9BF8"
 			id="tab_followers"
 			template_id="square_medium_text_tab_toggle"
 			part_of_template="true"
 			uniqueguid_in_template="5DCAE249-9E77-46AE-9C5E448BC42DD346"
-			uniqueguid="00016301-ACE3-300A-F93BF6EC8E5A1BF5"
+			uniqueguid="0EC3EBE0-F786-F32B-E4FCE0FF08AE9BF8"
 			dimensions="200.00,40.00"
 			dock_point="Top Center"
 			offset="210.00,66.00"
@@ -7318,66 +7360,66 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="active"
-					uniqueguid="47A0440A-AB27-B3A0-7B722586779CC71F"/>
+					uniqueguid="AD2BE8A2-929F-20DB-E9367CEE40F0BBF9"/>
 				<state_uniqueguid
 					name="down"
-					uniqueguid="A37F38EC-AE5F-85F1-D033D0CDBB3CF7BA"/>
+					uniqueguid="91AE718D-618A-E746-1CE36830DA4B5FB6"/>
 				<state_uniqueguid
 					name="down_off"
-					uniqueguid="927596DA-A70E-11FD-0D95B612AB11A1D5"/>
+					uniqueguid="AE0B4E0F-B6BD-E68C-C5EF7BF059B3724D"/>
 				<state_uniqueguid
 					name="hover"
-					uniqueguid="7632D6EE-015B-939E-E73C8132E1E2ECDD"/>
+					uniqueguid="0C18D388-E99C-9735-543060B3920A6B82"/>
 				<state_uniqueguid
 					name="inactive"
-					uniqueguid="D7495A30-D7E4-061C-50136688CF9677EE"/>
+					uniqueguid="2A83EB5E-6899-A937-3D0657753597AFD7"/>
 				<state_uniqueguid
 					name="selected"
-					uniqueguid="CF63272D-E9BE-70CC-6E24A92CD4B9B80A"/>
+					uniqueguid="61E64DEC-5F7C-18F7-A6174FD0C4C78777"/>
 				<state_uniqueguid
 					name="selected_down"
-					uniqueguid="B5CCC992-1808-D4DE-199FE6C4E25CC512"/>
+					uniqueguid="E4080748-A236-30AE-8F1BC8B6D3B7E344"/>
 				<state_uniqueguid
 					name="selected_down_off"
-					uniqueguid="9E818CE3-494A-B68A-B297AD7B1F322A10"/>
+					uniqueguid="5D27B23C-12B6-FE5A-3B93167F05FF583F"/>
 				<state_uniqueguid
 					name="selected_hover"
-					uniqueguid="8D20A4EA-6DF4-FF30-103EEF7A30BBB812"/>
+					uniqueguid="87BF1ED3-4C27-6393-16B920DC0DB3C4A7"/>
 				<state_uniqueguid
 					name="selected_inactive"
-					uniqueguid="6CFC9F20-EDB3-72EF-345268E56946D404"/>
+					uniqueguid="1F9BE9B4-E453-0121-2EDD635C4D9C1782"/>
 			</state_uniqueguids>
 			<component_image_uniqueguids>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_pressed.png"
-					uniqueguid="54CB8951-5FF8-3ACA-8FE241E4A03FB999"/>
+					uniqueguid="2D49AFB7-8DA6-FDDA-07562A890DB69E0E"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_active.png"
-					uniqueguid="7E553F65-547A-D986-29013A417E932145"/>
+					uniqueguid="425D609B-4945-166D-43401C741C94289C"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_hover.png"
-					uniqueguid="26A95509-B6C1-F92A-5494D181960D3D12"/>
+					uniqueguid="7A40DE52-AFB1-992E-300BB35B54799E7D"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_inactive.png"
-					uniqueguid="244C3577-37FB-B065-C854AF22EA4E9589"/>
+					uniqueguid="292EF1A7-C409-E282-281531DE685C061E"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected.png"
-					uniqueguid="D4342ABF-9090-AF15-E8AF5217F765F7B2"/>
+					uniqueguid="106F80D0-C909-159A-9F0A68119C6DE879"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected_hover.png"
-					uniqueguid="8083DE67-1280-C75F-D2F3AC90130E9B40"/>
+					uniqueguid="547EA20A-C7B1-5F90-E16E2F681A4418FB"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected_inactive.png"
-					uniqueguid="BAD5B3ED-7C3E-02B2-C3862EF2051D836E"/>
+					uniqueguid="A939C308-7985-5BC5-9D6522C187DACDE0"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_underlay.png"
-					uniqueguid="ECB07E7D-AD76-65A0-57E662B0E0FB2B52"/>
+					uniqueguid="E1F5487E-234B-61AA-8B18FC2E7DBFBA51"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_selected_underlay.png"
-					uniqueguid="1F638E6A-9781-67AF-84377995512D49E7"/>
+					uniqueguid="96C88219-DE43-908C-74E82E07C57F0346"/>
 				<component_image_uniqueguid
 					name="ui/skins/default/tab_square_medium_text_overlay.png"
-					uniqueguid="42285FFE-2743-E4DA-F3A27111E795AAA8"/>
+					uniqueguid="B0660C7B-55F0-6E85-E6C982B863BDE6D5"/>
 			</component_image_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context callback_id="StatePropagatorCallback"/>
@@ -7429,11 +7471,11 @@
 			</override_images>
 		</tab_followers>
 		<button_flame
-			this="795F372C-7344-F865-EF9A5AB2B654BEFD"
+			this="89E27C36-2C95-5176-C05C81031B681BC4"
 			id="button_flame"
 			part_of_template="true"
 			uniqueguid_in_template="7000B340-9B97-4C8A-828D153BEF0AF028"
-			uniqueguid="795F372C-7344-F865-EF9A5AB2B654BEFD"
+			uniqueguid="89E27C36-2C95-5176-C05C81031B681BC4"
 			dimensions="157.00,22.00"
 			dock_point="Center"
 			offset="0.00,-6.00"
@@ -7441,7 +7483,7 @@
 			<state_uniqueguids>
 				<state_uniqueguid
 					name="default"
-					uniqueguid="9A9403ED-6554-5875-422301F2B139444D"/>
+					uniqueguid="B89904F9-0327-CE92-FE3E0B843CAB5B08"/>
 			</state_uniqueguids>
 			<callbacks_with_context>
 				<callback_with_context
@@ -7477,16 +7519,16 @@
 			</override_images>
 		</button_flame>
 		<button_txt
-			this="2E95148F-84C3-3F40-DD4600094D0A1F7C"
+			this="5AD3F900-DC86-522D-65DE5B13F8E099FA"
 			id="button_txt"
 			offset="15.00,6.00"
 			docking="Center"
 			dock_offset="0.00,-4.00"
 			component_anchor_point="0.50,0.50"
 			tooltipslocalised="true"
-			uniqueguid="2E95148F-84C3-3F40-DD4600094D0A1F7C"
-			currentstate="9529DDFC-D264-21A6-BAEA27BC60A5C38D"
-			defaultstate="9529DDFC-D264-21A6-BAEA27BC60A5C38D">
+			uniqueguid="5AD3F900-DC86-522D-65DE5B13F8E099FA"
+			currentstate="124559A4-08AE-2AF6-3930D8CEFE4B842B"
+			defaultstate="124559A4-08AE-2AF6-3930D8CEFE4B842B">
 			<userproperties>
 				<property
 					name="dynamic_child"
@@ -7494,11 +7536,11 @@
 			</userproperties>
 			<states>
 				<default
-					this="9529DDFC-D264-21A6-BAEA27BC60A5C38D"
+					this="124559A4-08AE-2AF6-3930D8CEFE4B842B"
 					name="default"
 					width="157"
 					height="22"
-					uniqueguid="9529DDFC-D264-21A6-BAEA27BC60A5C38D">
+					uniqueguid="124559A4-08AE-2AF6-3930D8CEFE4B842B">
 					<component_text
 						text="Followers"
 						textvalign="Center"
